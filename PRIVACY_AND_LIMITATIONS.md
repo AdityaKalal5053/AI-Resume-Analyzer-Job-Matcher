@@ -34,7 +34,7 @@
 - **Residual processed-data privacy risk:** Automated regex redaction removed `481` PII matches across `215` rows, leaving `0` detectable structured patterns. However, **`32` processed rows** retain standalone `DOB`/`date-of-birth` keyword tokens without matching structured date patterns, and free-text resumes can still contain indirect identifiers or unmasked names. **Do not publish `data/raw/*` or `data/processed/*.csv` to public GitHub.**
 - **Minority-class scarcity:** `AGRICULTURE` (`44` train / `10` val / `9` test), `AUTOMOBILE` (`25` / `6` / `5`), and `BPO` (`15` / `4` / `3`) are flagged as low-support (`threshold=11`). On validation, `BPO` scored **`0.0000` F1** across all five evaluated candidates.
 - **Genuine domain overlap:** Read-only `train.csv` diagnostics showed **`ARTS ↔ TEACHER` centroid cosine similarity = `0.789`**, with **`43.1%`** of `ARTS` training resumes containing the word `"teacher"`. Similarly, `CONSULTANT ↔ INFORMATION-TECHNOLOGY` = `0.790`.
-- **Current saved model vs experiments:** `models/role_classifier.joblib` is currently the **Phase 3C baseline `B0` (`random_forest`, `54.83 MB`)**. `E1_soft_50_50` has **not** been promoted, and locked **`test.csv` evaluation has not been executed** (`test_metrics: null`).
+- **Active model vs preserved baseline:** The default optional auxiliary classifier is now **`E1_soft_50_50`** (`models/role_classifier_e1.joblib`, `71.48 MB`, pre-registered locked test Macro F1 **`0.6745`**). Baseline **`B0_rf_baseline`** (`models/role_classifier.joblib`, `54.83 MB`, locked test Macro F1 `0.6305`) is preserved unchanged on disk; no silent fallback occurs if `E1` is missing or corrupt. One-time locked `test.csv` evaluation is complete (`models/phase3c_final_test_metrics.json`; `0` tuning or test-based selection).
 
 ### Scoring, Embeddings & GenAI Limitations
 - **Unvalidated heuristic weights:** Initial match weights (`40/30/15/15`) and ATS weights (`20/20/30/15/15`) are configurable defaults and have **not** yet been validated or ablated against a manually audited 30–50 pair real-world resume–JD benchmark.
@@ -54,7 +54,7 @@ Before staging or pushing to any remote repository:
 - [ ] Confirm `models/**/*.joblib` and other model weight binaries are ignored (keep only `.gitkeep` and verified aggregate metrics JSON).
 - [ ] Confirm local caches (`hf_cache/`, `.cache/`, `.venv/`, `conda_envs/`, `.coverage`, `__pycache__/`) are ignored.
 - [ ] Scan staged diffs for accidental API keys, tokens, emails, phone numbers, or local user paths/exports.
-- [ ] Review `models/role_classifier_metrics.json` and `models/experiments/phase3c_option2_cv_results.json` to confirm aggregate-only content (no raw resume text or PII).
+- [ ] Review `models/role_classifier_metrics.json`, `models/experiments/phase3c_option2_cv_results.json`, and `models/phase3c_final_test_metrics.json` to confirm aggregate-only content (no raw resume text or PII).
 - [ ] Keep `reports/figures/` limited to aggregate diagnostic charts (no screenshots containing real candidate PII).
 
 ## 5. Related Documentation

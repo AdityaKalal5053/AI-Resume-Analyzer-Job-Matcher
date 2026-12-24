@@ -1,0 +1,196 @@
+resume_id,role_family,experience_years_approx,contains_fictional_pii_in_source,stored_redacted,synthetic,source_type,pii_checked,demo_scenario,resume_text
+SYN-RES-01,data_science_ml,3.5,False,False,True,synthetic_authored,True,Strong match for ML Engineer JD (01_ml_engineer.txt).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Data Scientist (Mid-Level)
+
+SUMMARY
+Analytical Data Scientist with 3.5 years of experience building supervised machine learning models, NLP pipelines, and decision-support dashboards. Experienced in translating messy operational datasets into reproducible Python workflows and measurable business outcomes.
+
+TECHNICAL SKILLS
+Python, SQL, PostgreSQL, scikit-learn, PyTorch, pandas, NumPy, SciPy, NLP, spaCy, Sentence Transformers, Hugging Face Transformers, MLflow, Docker, Git, Matplotlib, Plotly, Streamlit, Hypothesis Testing, Feature Engineering, A/B Testing
+
+EXPERIENCE
+Data Scientist | Fictional Analytics Corp | Jun 2023 - Present
+- Built a customer churn classification pipeline using scikit-learn (Logistic Regression and Gradient Boosting), improving recall on at-risk cohorts by 14% in offline cross-validation.
+- Developed semantic document similarity prototypes with Sentence Transformers (all-MiniLM-L6-v2) and cosine similarity to support internal ticket routing.
+- Reduced manual weekly reporting time by 6 hours by deploying a local Streamlit and Plotly KPI dashboard backed by PostgreSQL views.
+- Tracked experiments, hyperparameters, and model artifacts with MLflow and Dockerized inference scripts.
+
+Junior Data Scientist | Sample Retail Labs | Jan 2022 - May 2023
+- Engineered SQL and pandas feature pipelines across 2M+ transactional records with automated data quality checks.
+- Performed A/B test power calculations and statistical significance evaluations for promotional campaigns.
+- Collaborated with product managers and software engineers to document model limitations and monitoring thresholds.
+
+EDUCATION
+Master of Science in Data Science | Sample State University | 2021
+Bachelor of Science in Computer Science | Sample Institute of Technology | 2019
+
+PROJECTS
+- Policy Document Search Engine: Implemented TF-IDF and dense embedding hybrid retrieval evaluated with NDCG@5 on internal test queries."
+SYN-RES-02,software_engineering,1.0,False,False,True,synthetic_authored,True,Strong junior match for Python Backend JD (02_python_backend_developer.txt).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Junior Python Backend Developer
+
+SUMMARY
+Backend-focused software developer with 1 year of professional experience designing REST APIs, relational schemas, and automated unit test suites in Python. Interested in maintainable service architecture and reliable deployment practices.
+
+TECHNICAL SKILLS
+Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Redis, Docker, Git, GitHub Actions, pytest, Pydantic, SQLAlchemy, Linux, JSON, Unit Testing, Postman
+
+EXPERIENCE
+Junior Backend Developer | Demo Software Studio | Aug 2024 - Present
+- Implemented 12 FastAPI REST endpoints validated with Pydantic schemas for inventory and order tracking workflows.
+- Optimized slow PostgreSQL queries by adding composite indexes and reviewing execution plans, lowering median API latency from 420ms to 165ms.
+- Wrote 85+ pytest unit and integration tests executed on every pull request through GitHub Actions CI.
+- Containerized local development services with Docker Compose including API, PostgreSQL, and Redis cache.
+
+Software Engineering Intern | Mock Web Solutions | Jan 2024 - Jun 2024
+- Maintained legacy Django views and migrated configuration secrets out of source code into environment variables.
+- Documented OpenAPI endpoints and resolved customer-reported JSON serialization bugs.
+
+EDUCATION
+Bachelor of Technology in Computer Engineering | Fictional Engineering College | 2024
+
+PROJECTS
+- Task Queue Service: Built a lightweight task scheduling REST API using FastAPI, Redis, and structured logging."
+SYN-RES-03,frontend_fullstack,4.0,False,False,True,synthetic_authored,True,Strong match for Full-Stack / React JD (03_fullstack_react_engineer.txt).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Frontend / Full-Stack React Engineer (Mid-Level)
+
+SUMMARY
+Product-minded Frontend Engineer with 4 years of experience delivering accessible, responsive web applications using React, TypeScript, and modern state management. Strong collaboration with UX designers and backend API teams.
+
+TECHNICAL SKILLS
+JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Tailwind CSS, Redux, GraphQL, REST API, Node.js, Express.js, Jest, Cypress, Playwright, Git, Webpack, Vite, Figma, Web Accessibility, Responsive Design
+
+EXPERIENCE
+Frontend Engineer | Sample SaaS Platform | Mar 2022 - Present
+- Architected a modular React and TypeScript component library used across four customer-facing dashboards, reducing duplicated UI code by 35%.
+- Improved Core Web Vitals (LCP reduced from 3.4s to 1.8s) via code splitting, lazy image loading, and Vite bundle optimization.
+- Built end-to-end Cypress and Playwright regression tests for authentication, billing forms, and filterable data tables.
+- Partnered with UX designers in Figma to satisfy WCAG 2.1 AA keyboard navigation and color contrast standards.
+
+Junior Web Developer | Demo Digital Agency | Jul 2020 - Feb 2022
+- Converted responsive design mockups into accessible HTML5, CSS3, and React interfaces backed by Node.js/Express REST APIs.
+- Integrated GraphQL queries and client-side caching to streamline multi-step user onboarding flows.
+
+EDUCATION
+Bachelor of Science in Information Technology | Example City University | 2020
+
+CERTIFICATIONS
+- Web Accessibility Specialist (Practice Course, Fictional Provider) | 2023"
+SYN-RES-04,data_engineering,2.0,False,False,True,synthetic_authored,True,Strong match for Data Analyst SQL & BI JD (04_data_analyst_sql_bi.txt).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Data Analyst (SQL & BI)
+
+SUMMARY
+Detail-oriented Data Analyst with 2 years of experience turning operational and sales data into executive-ready BI dashboards, automated SQL reports, and clear business insights for cross-functional stakeholders.
+
+TECHNICAL SKILLS
+SQL, PostgreSQL, MySQL, Microsoft Excel, Power BI, Tableau, DAX, Python, pandas, Google Sheets, Data Visualization, ETL, Data Cleaning, KPI Reporting, Statistical Analysis, Stakeholder Management, Business Intelligence
+
+EXPERIENCE
+Data Analyst | Fictional Commerce Group | May 2023 - Present
+- Designed interactive Power BI and Tableau dashboards tracking monthly recurring revenue, cohort retention, and regional fulfillment SLAs.
+- Wrote reusable PostgreSQL CTEs and window-function queries to reconcile daily order discrepancies across three operational tables.
+- Automated recurring Excel pivot workflows using pandas scripts, saving analysts roughly 5 hours each week.
+- Presented weekly variance analyses and pricing experiment takeaways to finance and operations managers.
+
+Business Analytics Intern | Sample Logistics Co. | Sep 2022 - Apr 2023
+- Cleaned historical shipment CSV exports and documented data dictionary definitions for 40+ KPI metrics.
+- Built route-delay heatmaps in Power BI to highlight seasonal bottlenecks.
+
+EDUCATION
+Bachelor of Science in Statistics | Sample Valley University | 2022"
+SYN-RES-05,cloud_devops,5.0,False,False,True,synthetic_authored,True,Strong match for Cloud & DevOps JD (05_cloud_devops_engineer.txt).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Senior Cloud & DevOps Engineer
+
+SUMMARY
+Site reliability and DevOps engineer with 5 years of experience automating multi-environment cloud infrastructure, Kubernetes deployments, CI/CD delivery pipelines, and observability stacks with a strong focus on security and uptime.
+
+TECHNICAL SKILLS
+AWS, Terraform, Kubernetes, Docker, Helm, Linux, Bash, Python, GitHub Actions, Jenkins, GitLab CI, CI/CD, Prometheus, Grafana, OpenTelemetry, Ansible, Nginx, IAM, VPC, Networking, Incident Management, Infrastructure as Code
+
+EXPERIENCE
+Senior DevOps Engineer | Demo Cloud Systems | Apr 2022 - Present
+- Provisioned reproducible AWS environments (VPC, EKS, RDS, S3, IAM least-privilege roles) using modular Terraform stacks across dev, staging, and production.
+- Migrated 18 microservices from manual VM scripts to Helm-managed Kubernetes deployments with automated canary rollbacks.
+- Reduced deployment lead time by 60% by standardizing GitHub Actions CI/CD templates with container vulnerability scanning.
+- Maintained Prometheus, Grafana, and alerting SLO dashboards; led blameless post-incident reviews that decreased repeat paging incidents by 30%.
+
+DevOps Engineer | Fictional Hosting Inc. | Jun 2020 - Mar 2022
+- Built Jenkins and Ansible automation for Linux patch management, TLS certificate rotation, and automated backup verification.
+- Scripted log archival and cost-anomaly checks in Python and Bash, trimming idle cloud compute spend by 22%.
+
+EDUCATION
+Bachelor of Science in Computer Systems | Sample Technical University | 2019
+
+CERTIFICATIONS
+- Certified Cloud Practitioner (Fictional Placeholder Cert) | 2021"
+SYN-RES-06,software_engineering,0.0,False,False,True,synthetic_authored,True,Fresher/internship profile with academic projects; partial/weak match against mid-level JDs.,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Computer Science Graduate / Fresher (0 Years Full-Time)
+
+SUMMARY
+Recent Computer Science graduate seeking an entry-level software engineering or junior data/ML internship role. Strong academic foundation in Python, data structures, algorithms, SQL, and collaborative Git workflows.
+
+TECHNICAL SKILLS
+Python, Java, C++, SQL, HTML5, CSS3, Git, GitHub, scikit-learn, pandas, NumPy, Flask, Data Structures, Algorithms, Object-Oriented Programming, Problem Solving, Teamwork
+
+EDUCATION
+Bachelor of Technology in Computer Science | Sample Public University | 2026
+Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Machine Learning Fundamentals, Computer Networks.
+
+ACADEMIC PROJECTS
+- Library Management Web App (Flask, SQLite, HTML5, CSS3): Built book borrowing, return tracking, and role-based login with basic unit tests.
+- Student Performance Predictor (Python, pandas, scikit-learn): Compared Decision Tree and Logistic Regression classifiers on a classroom dataset and visualized feature importance with Matplotlib.
+- Sorting Algorithm Visualizer (Java): Interactive desktop tool illustrating merge sort, quicksort, and binary search steps.
+
+EXTRACURRICULAR
+- Peer Coding Club Volunteer: Assisted first-year students with debugging Python assignments and basic Git pull requests."
+SYN-RES-07,qa_testing,3.0,False,False,True,synthetic_authored,True,Career switcher (QA to Data Analytics); partial match for Data Analyst JD.,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Career Switcher (QA Engineer Transitioning to Data Analytics)
+
+SUMMARY
+Quality Assurance Engineer with 3 years of software testing and SQL validation experience, actively transitioning into Data Analytics. Completed structured coursework in Python, pandas, Power BI, and dashboard design while applying analytical rigor to defect trends.
+
+TECHNICAL SKILLS
+SQL, MySQL, Python, pandas, Microsoft Excel, Power BI, Manual Testing, Automated Testing, Selenium, Jira, Regression Testing, Test Planning, API Testing, Postman, Data Cleaning, Communication, Agile, Scrum
+
+EXPERIENCE
+QA Engineer | Fictional Enterprise Apps | Feb 2022 - Present
+- Executed SQL verification queries across staging MySQL databases to validate ETL migration totals and identify 45+ data integrity defects before release.
+- Built weekly release-quality tracking reports in Excel and Power BI analyzing defect severity, turnaround time, and regression rates.
+- Maintained Selenium UI smoke tests and Postman API test collections inside Agile Scrum sprints.
+- Partnered with product owners to refine acceptance criteria and document edge cases clearly.
+
+TRANSITION PROJECTS
+- E-Commerce Returns Dashboard (Power BI, SQL, pandas): Cleaned a fictional order-returns dataset and built drill-down visuals by product category and return reason.
+- Customer Support Trend Notebook (Python, pandas, Matplotlib): Summarized monthly ticket volume spikes and created simple moving-average baselines.
+
+EDUCATION
+Bachelor of Science in Electronics | Demo Regional University | 2021"
+SYN-RES-08,product_business,4.5,True,True,True,synthetic_authored,True,Domain mismatch for engineering JDs (source fictional PII header redacted for public dataset).,"[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+[FICTIONAL PII PLACEHOLDER HEADER REDACTED FOR PUBLIC DATASET]
+[NAME_REDACTED]
+[EMAIL_REDACTED]
+[PHONE_REDACTED]
+[ADDRESS_REDACTED]
+[PROFILE_LINK_REDACTED]
+[PROFILE_LINK_REDACTED]
+[DOB_REDACTED] (Fictional placeholder)
+
+SUMMARY
+Creative Digital Marketing Specialist with 4.5 years of experience managing paid social campaigns, SEO content calendars, brand copywriting, and email nurture funnels for consumer lifestyle brands.
+
+SKILLS
+SEO, Content Marketing, Social Media Marketing, Email Marketing, Google Analytics, Copywriting, Brand Strategy, Paid Advertising, Campaign Management, Stakeholder Management, Communication, Presentation Skills, Canva
+
+EXPERIENCE
+Senior Marketing Specialist | Fictional Lifestyle Brand | May 2022 - Present
+- Planned quarterly editorial and SEO blog calendars, increasing organic newsletter sign-ups by 28% year over year.
+- Managed paid social media budgets across Instagram and LinkedIn campaigns, optimizing ad copy and audience segmentation.
+- Coordinated agency photoshoots, influencer briefs, and seasonal product launch toolkits.
+- Reported monthly campaign engagement metrics in slide decks for executive review.
+
+Marketing Coordinator | Sample Media House | Aug 2020 - Apr 2022
+- Wrote email drip sequences, press release drafts, and landing page copy aligned with brand voice guidelines.
+- Tracked click-through rates, bounce rates, and conversion funnels in Google Analytics.
+
+EDUCATION
+Bachelor of Arts in Communications | Fictional Liberal Arts College | 2020"

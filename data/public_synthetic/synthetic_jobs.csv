@@ -1,0 +1,110 @@
+jd_id,title,role_family,min_experience_years,required_skills_json,preferred_skills_json,synthetic,source_type,pii_checked,jd_text
+SYN-JD-01,Machine Learning Engineer (Mid-Level),data_science_ml,3.0,"[""python"", ""scikit-learn"", ""pandas"", ""numpy"", ""sql"", ""postgresql"", ""sentence transformers"", ""hugging face transformers"", ""spacy"", ""mlflow"", ""docker"", ""git"", ""feature engineering""]","[""pytorch"", ""streamlit"", ""plotly"", ""a/b testing"", ""hypothesis testing""]",True,synthetic_authored,True,"[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Machine Learning Engineer (Mid-Level)
+Company: Fictional AI Labs
+Experience Required: 3+ years
+
+ABOUT THE ROLE
+We are looking for a Machine Learning Engineer to build explainable NLP pipelines, predictive models, and reproducible evaluation workflows for internal decision-support tools.
+
+REQUIRED SKILLS
+- 3+ years of professional experience in Python for machine learning and data science.
+- Strong hands-on experience with scikit-learn, pandas, NumPy, and SQL (PostgreSQL preferred).
+- Experience developing NLP pipelines or semantic search systems using Sentence Transformers, Hugging Face Transformers, or spaCy.
+- Familiarity with model evaluation, cross-validation, feature engineering, and experiment tracking (MLflow).
+- Experience packaging services or reproducible environments with Docker and Git.
+
+PREFERRED SKILLS
+- PyTorch for deep learning prototyping.
+- Experience building interactive demos with Streamlit or Plotly.
+- Knowledge of A/B testing and hypothesis testing.
+
+EDUCATION
+Bachelor's or Master's degree in Computer Science, Data Science, Statistics, or related quantitative field."
+SYN-JD-02,Python Backend Developer (Junior to Mid),software_engineering,1.0,"[""python"", ""fastapi"", ""django"", ""flask"", ""rest api"", ""sql"", ""postgresql"", ""pydantic"", ""pytest"", ""docker"", ""git"", ""github actions""]","[""redis"", ""sqlalchemy"", ""linux"", ""json""]",True,synthetic_authored,True,"[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Python Backend Developer (Junior to Mid)
+Company: Sample SaaS Engineering
+Experience Required: 1-3 years
+
+ABOUT THE ROLE
+Join our platform engineering team to design, test, and maintain high-reliability REST APIs powering customer analytics and workflow automation.
+
+REQUIRED SKILLS
+- 1+ years of experience building backend services in Python using FastAPI, Django, or Flask.
+- Solid understanding of REST API design, JSON validation (Pydantic preferred), and relational databases (PostgreSQL / SQL).
+- Hands-on experience writing automated unit and integration tests with pytest.
+- Familiarity with Docker, Git, and CI pipelines (such as GitHub Actions).
+
+PREFERRED SKILLS
+- Experience with Redis caching and asynchronous task queues.
+- Familiarity with SQLAlchemy ORM and SQL query plan tuning.
+- Basic Linux command-line fluency and OpenAPI documentation practices.
+
+EDUCATION
+Bachelor's degree in Computer Science, Software Engineering, or equivalent practical experience."
+SYN-JD-03,Full-Stack / React Frontend Engineer,frontend_fullstack,3.0,"[""react"", ""typescript"", ""javascript"", ""html5"", ""css3"", ""tailwind css"", ""redux"", ""rest api"", ""graphql"", ""node.js"", ""express.js"", ""jest"", ""cypress"", ""playwright"", ""web accessibility"", ""responsive design""]","[""next.js"", ""vite"", ""figma""]",True,synthetic_authored,True,"[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Full-Stack / React Frontend Engineer
+Company: Demo Web Products
+Experience Required: 3+ years
+
+ABOUT THE ROLE
+We need a user-focused engineer to lead UI component architecture, maintain responsive accessibility standards, and integrate modern REST and GraphQL APIs across our web suite.
+
+REQUIRED SKILLS
+- 3+ years of professional frontend development with React, TypeScript, and JavaScript.
+- Strong proficiency in HTML5, CSS3, Tailwind CSS, and modern state management (Redux or similar).
+- Experience consuming REST API and GraphQL endpoints, plus familiarity with Node.js and Express.js.
+- Commitment to automated frontend testing (Jest, Cypress, or Playwright).
+- Understanding of Web Accessibility (WCAG) and responsive design principles.
+
+PREFERRED SKILLS
+- Next.js and Vite build optimization experience.
+- Collaboration with UX teams in Figma.
+- Performance tuning for Core Web Vitals.
+
+EDUCATION
+Bachelor's degree in Information Technology, Computer Science, or equivalent portfolio experience."
+SYN-JD-04,Data Analyst (SQL & BI),data_engineering,2.0,"[""sql"", ""postgresql"", ""mysql"", ""power bi"", ""dax"", ""tableau"", ""microsoft excel"", ""etl"", ""data cleaning"", ""stakeholder management"", ""kpi reporting""]","[""python"", ""pandas"", ""statistical analysis"", ""google sheets""]",True,synthetic_authored,True,"[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Data Analyst (SQL & BI)
+Company: Fictional Insights Corp
+Experience Required: 2+ years
+
+ABOUT THE ROLE
+Help business stakeholders make informed decisions by building reliable SQL reporting pipelines, interactive dashboards, and clear analytical summaries.
+
+REQUIRED SKILLS
+- 2+ years of experience in data analysis, reporting, or business intelligence.
+- Advanced SQL skills (CTEs, window functions, PostgreSQL or MySQL).
+- Proficiency with BI visualization tools such as Power BI (including DAX) or Tableau.
+- Strong experience in Microsoft Excel and data cleaning / ETL workflows.
+- Clear communication and stakeholder management skills for presenting KPI findings.
+
+PREFERRED SKILLS
+- Working knowledge of Python and pandas for automating repetitive analyses.
+- Statistical analysis fundamentals and familiarity with Google Sheets.
+- Experience documenting data dictionaries and KPI definitions.
+
+EDUCATION
+Bachelor's degree in Statistics, Economics, Mathematics, Computer Science, or related field."
+SYN-JD-05,Cloud & DevOps Engineer,cloud_devops,4.0,"[""aws"", ""terraform"", ""docker"", ""kubernetes"", ""helm"", ""ci/cd"", ""github actions"", ""gitlab ci"", ""jenkins"", ""linux"", ""bash"", ""python"", ""prometheus"", ""grafana""]","[""ansible"", ""nginx"", ""iam"", ""vpc"", ""opentelemetry"", ""incident management""]",True,synthetic_authored,True,"[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Cloud & DevOps Engineer
+Company: Mock Infrastructure Group
+Experience Required: 4+ years
+
+ABOUT THE ROLE
+Own cloud reliability, Infrastructure as Code automation, container orchestration, and observability tooling across multi-environment production workloads.
+
+REQUIRED SKILLS
+- 4+ years of hands-on DevOps or SRE experience managing AWS cloud environments.
+- Deep experience with Terraform (Infrastructure as Code), Docker, Kubernetes, and Helm.
+- Strong CI/CD automation skills using GitHub Actions, GitLab CI, or Jenkins.
+- Solid Linux administration, Bash scripting, and Python automation capabilities.
+- Experience configuring monitoring/alerting stacks with Prometheus and Grafana.
+
+PREFERRED SKILLS
+- Configuration management with Ansible and reverse proxies like Nginx.
+- Knowledge of IAM least-privilege policies, VPC networking, and TLS rotation.
+- OpenTelemetry instrumentation and incident management experience.
+
+EDUCATION
+Bachelor's degree in Computer Engineering, Systems Engineering, or equivalent experience."

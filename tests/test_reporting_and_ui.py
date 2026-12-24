@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
+import joblib
 import plotly.graph_objects as go
 import pytest
 
@@ -34,6 +35,7 @@ from resume_matcher.ui import (
     try_load_local_encoder,
     try_load_role_classifier,
 )
+from resume_matcher.ui.services import DEFAULT_ROLE_MODEL_PATH
 
 
 def _load_sample_inputs() -> tuple[bytes, str, str]:
@@ -294,6 +296,10 @@ def test_streamlit_apptest_smoke_offline(monkeypatch: pytest.MonkeyPatch) -> Non
     assert not at.exception
     assert at.title[0].value == "AI Resume Analyzer & Job Matcher"
 
+    # Verify default auxiliary role classifier checkbox remains lazy/off.
+    role_cb = next(cb for cb in at.sidebar.checkbox if "Role Classifier" in cb.label)
+    assert role_cb.value is False
+
     # Disable semantic encoder in headless smoke test so it stays instant & offline.
     for cb in at.sidebar.checkbox:
         if "MiniLM" in cb.label:
@@ -334,3 +340,60 @@ def test_streamlit_apptest_smoke_offline(monkeypatch: pytest.MonkeyPatch) -> Non
     # Navigate to Methodology & Privacy.
     at.sidebar.radio[0].set_value("Methodology & Privacy").run()
     assert not at.exception
+
+
+def test_role_classifier_default_e1_loader_and_fallbacks(tmp_path: Path) -> None:
+    """Verify E1 default path, explicit missing/corrupt errors, and non-scoring integration."""
+    assert DEFAULT_ROLE_MODEL_PATH.name == "role_classifier_e1.joblib"
+
+    # Missing file reports the requested filename (no silent fallback to B0).
+    missing_clf, missing_err = try_load_role_classifier(tmp_path / "missing_e1.joblib")
+    assert missing_clf is None
+    assert missing_err is not None
+    assert "missing_e1.joblib" in missing_err
+    assert "role_classifier.joblib" not in missing_err
+
+    # Corrupt bytes fail gracefully with a clear exception-type warning.
+    corrupt_path = tmp_path / "corrupt.joblib"
+    corrupt_path.write_bytes(b"not-a-valid-joblib-payload")
+    corrupt_clf, corrupt_err = try_load_role_classifier(corrupt_path)
+    assert corrupt_clf is None
+    assert corrupt_err is not None
+    assert "Could not load role classifier" in corrupt_err
+
+    # Valid joblib object missing required RoleClassifier keys fails gracefully.
+    invalid_payload_path = tmp_path / "invalid_payload.joblib"
+    joblib.dump({"unexpected": True}, invalid_payload_path)
+    inv_clf, inv_err = try_load_role_classifier(invalid_payload_path)
+    assert inv_clf is None
+    assert inv_err is not None
+    assert "ValueError" in inv_err
+
+    # Live artifact check (skips cleanly in environments without local gitignored model binary).
+    if not DEFAULT_ROLE_MODEL_PATH.exists():
+        pytest.skip("Local role_classifier_e1.joblib artifact not present.")
+
+    clf, clf_err = try_load_role_classifier()
+    assert clf_err is None
+    assert clf is not None
+    assert clf.model_name == "E1_soft_50_50"
+    assert len(clf.classes_) == 24
+
+    res_bytes, res_name, jd_text = _load_sample_inputs()
+    without_clf = analyze_single_resume(
+        file_bytes=res_bytes,
+        filename=res_name,
+        jd_text=jd_text,
+        role_classifier=None,
+    )
+    with_clf = analyze_single_resume(
+        file_bytes=res_bytes,
+        filename=res_name,
+        jd_text=jd_text,
+        role_classifier=clf,
+    )
+    assert with_clf.match_result.overall_score == without_clf.match_result.overall_score
+    preds = with_clf.match_result.predicted_role_categories
+    assert len(preds) == 3
+    assert all(isinstance(cat, str) and 0.0 <= prob <= 1.0 for cat, prob in preds)
+    assert sum(prob for _, prob in preds) <= 1.0 + 1e-6

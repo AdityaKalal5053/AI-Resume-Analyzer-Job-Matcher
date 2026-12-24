@@ -29,7 +29,7 @@ from resume_matcher.parsers import parse_resume_bytes
 from resume_matcher.schemas import JobSpec, MatchResult, ParsedResume
 from resume_matcher.security import ResumeValidationError, sanitize_filename
 
-DEFAULT_ROLE_MODEL_PATH = MODELS_DIR / "role_classifier.joblib"
+DEFAULT_ROLE_MODEL_PATH = MODELS_DIR / "role_classifier_e1.joblib"
 DEFAULT_LOCAL_HF_CACHE = Path(r"D:\hf_cache")
 
 
@@ -110,7 +110,10 @@ def try_load_role_classifier(
     """Load optional auxiliary ML role classifier if the local artifact exists."""
     target = model_path if model_path is not None else DEFAULT_ROLE_MODEL_PATH
     if not target.exists():
-        return None, "Role classifier artifact not found (models/role_classifier.joblib)."
+        display_path = (
+            f"models/{target.name}" if target.parent == MODELS_DIR else target.name
+        )
+        return None, f"Role classifier artifact not found ({display_path})."
     try:
         return RoleClassifier.load(target), None
     except Exception as exc:

@@ -1,6 +1,6 @@
 # Dataset Card — AI Resume Analyzer & Job Matcher
 
-> **Status:** **Phase 1A (local baseline) + Phase 1B-3 (cleaned, PII-redacted, group-stratified public resume corpus) complete.** Phase 3C validation-only role-classifier baseline training (`models/role_classifier.joblib`, baseline `B0` `random_forest`) and `train.csv`-only Option 2 CV experiments are complete; **locked `test.csv` evaluation has not yet been run (`test_metrics: null`) and candidate `E1_soft_50_50` is not promoted.** Manual auditing of a 30–50 pair resume–JD relevance benchmark and optional O*NET enrichment remain future steps.
+> **Status:** **Phase 1A (local baseline) + Phase 1B-3 (cleaned, PII-redacted, group-stratified public resume corpus) complete.** Phase 3C baseline training (`B0`, `models/role_classifier.joblib`), Option 2 CV experiments, validation comparison, and one-time locked `test.csv` evaluation (`models/phase3c_final_test_metrics.json`: **`E1_soft_50_50` Macro F1 `0.6745`** vs `B0_rf_baseline` `0.6305`) are complete. **`models/role_classifier_e1.joblib` (`E1_soft_50_50`) is promoted as the default optional auxiliary role classifier** (`B0` remains preserved unchanged). Manual auditing of a 30–50 pair resume–JD relevance benchmark and optional O*NET enrichment remain future steps.
 
 ## 1. Purpose & Scope
 This document records provenance, licensing, schema, cleaning/deduplication rules, PII handling, actual executed statistics, and known limitations for every dataset, taxonomy, benchmark template, and synthetic sample used in this project.
@@ -18,6 +18,7 @@ This document records provenance, licensing, schema, cleaning/deduplication rule
 | `data/taxonomy/skills_taxonomy.json` & `taxonomy_metadata.json` | `242` canonical skills, `317` aliases, `76` `exact_match_only` guards | Manually curated locally (ESCO/O*NET-style; **not** an official ESCO/O*NET import; `0` external URIs) | Curated local ontology | Verified (Phase 1A) |
 | `data/benchmark/ANNOTATION_RUBRIC.md`, `benchmark_schema.json`, `resume_jd_benchmark_template.jsonl` | Rubric (grades `0–3`), JSON Schema, and `4` schema template rows | Authored locally (`synthetic: true`, `is_template: true`) | **Synthetic template only** | Schema verified; real 30–50 pair audit pending |
 | `data/samples/` (`8` resumes, `5` JDs, `manifest.json`) | Demo profiles & JDs (`SYN-RES-08` holds strictly fictional PII) | Authored locally (`dataset_synthetic: true`) | **Synthetic demo data only** | Verified (Phase 1A) |
+| `data/public_synthetic/` (`synthetic_resumes.csv`, `synthetic_jobs.csv`, `synthetic_resume_jd_pairs.{csv,jsonl}`, `README.md`) | Tabular internship package: `8` resumes (`SYN-RES-08` **redacted only**), `5` JDs, `40` rubric-graded pairs (`0–3`) | Derived deterministically from `data/samples/` via `scripts/build_public_synthetic_dataset.py` | **Synthetic demo/schema package only** (not `E1` training data) | Verified (`tests/test_public_synthetic_dataset.py`) |
 
 ## 3. Raw File Integrity (`data/raw/opensporks_resumes_Resume.csv`)
 - **Pinned HF Revision SHA:** `ed4cb5f3fd1ce7e0a0e74e1a09c1a3b702c2c2eb`
@@ -71,9 +72,10 @@ This document records provenance, licensing, schema, cleaning/deduplication rule
 - `reports/figures/phase1b_text_length_distribution.png` — cleaned resume word-count histogram with median/mean markers.
 - `reports/figures/phase1b_pii_redaction_summary.png` — before vs after detectable PII row counts.
 
-## 8. Phase 1A Baseline Summary (Unchanged)
+## 8. Phase 1A Baseline Summary & Public Synthetic Package
 - **Taxonomy (`scripts/validate_taxonomy.py`):** `242` canonical skills (`tool: 113`, `domain: 79`, `technical: 40`, `soft: 10`), `317` aliases, `76` `exact_match_only` guards, `0` external URIs.
 - **Synthetic samples (`scripts/validate_samples.py`):** `8` resumes (`178–267` words), `5` JDs (`141–157` words), `4` synthetic benchmark template rows (`grades {0:1, 1:1, 2:1, 3:1}`).
+- **Public synthetic tabular package (`data/public_synthetic/`):** `8` resumes (`SYN-RES-08` stored **redacted only** with zero detectable PII/URLs/emails/phones/addresses/DOB), `5` JDs, and `40` deterministic pairs (`grades {0:15, 1:17, 2:3, 3:5}`) matching `benchmark_schema.json`. Strictly synthetic demonstration/schema data — **not** real-world hiring data and **not** the `E1_soft_50_50` training corpus.
 
 ## 9. Known Limitations
 - **Scraped upstream provenance:** `opensporks/resumes` originates from `livecareer.com` sample resumes (CC0-1.0 on HF/Kaggle). Its text formatting and template placeholders (`Company Name`, `City, State`) differ from real applicant PDFs; classifier metrics on this dataset reflect performance on this benchmark corpus, not arbitrary real-world hiring pipelines.

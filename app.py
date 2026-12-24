@@ -96,7 +96,7 @@ def main() -> None:
         use_role_clf = st.checkbox(
             "Enable Auxiliary Role Classifier",
             value=False,
-            help="Loads local models/role_classifier.joblib for auxiliary context only.",
+            help="Loads local models/role_classifier_e1.joblib for auxiliary context only.",
         )
 
         with st.expander("Match Weight Overrides"):
