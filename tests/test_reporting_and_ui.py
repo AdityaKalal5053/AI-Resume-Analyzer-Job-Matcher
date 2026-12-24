@@ -162,9 +162,16 @@ def test_all_five_plotly_charts_and_edge_cases() -> None:
 
     f_gauge = create_overall_score_gauge(bundle.match_result.overall_score)
     assert isinstance(f_gauge, go.Figure) and len(f_gauge.data) == 1
+    assert f_gauge.layout.margin.l >= 32
+    assert f_gauge.layout.margin.r >= 40
 
     f_comp = create_component_breakdown_chart(bundle.match_result)
     assert isinstance(f_comp, go.Figure) and len(f_comp.data) == 1
+    assert f_comp.layout.title.text == "Component Score Breakdown"
+    assert len(f_comp.layout.title.text) <= 32
+    assert f_comp.layout.xaxis.range[1] >= 120
+    assert list(f_comp.layout.xaxis.tickvals) == [0, 20, 40, 60, 80, 100]
+    assert f_comp.layout.margin.r >= 32
 
     f_gap = create_skill_gap_chart(bundle.match_result.skill_gap)
     assert isinstance(f_gap, go.Figure) and len(f_gap.data) == 3

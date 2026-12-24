@@ -56,7 +56,9 @@ def create_overall_score_gauge(overall_score: float) -> go.Figure:
             },
         )
     )
-    return _apply_base_layout(fig, "Overall Hybrid Match Score", height=270)
+    fig = _apply_base_layout(fig, "Overall Hybrid Match Score", height=270)
+    fig.update_layout(margin={"l": 36, "r": 44, "t": 52, "b": 28})
+    return fig
 
 
 def create_component_breakdown_chart(match_result: MatchResult) -> go.Figure:
@@ -85,9 +87,15 @@ def create_component_breakdown_chart(match_result: MatchResult) -> go.Figure:
             hovertemplate="%{y}: <b>%{x:.1f}/100</b><extra></extra>",
         )
     )
-    fig.update_xaxes(range=[0, 112], title="Score (0–100)")
+    fig.update_xaxes(
+        range=[0, 122],
+        tickvals=[0, 20, 40, 60, 80, 100],
+        title="Score (0–100)",
+    )
     fig.update_yaxes(title="")
-    return _apply_base_layout(fig, "Component Score Breakdown (with Effective Weights)", height=270)
+    fig = _apply_base_layout(fig, "Component Score Breakdown", height=270)
+    fig.update_layout(margin={"l": 20, "r": 36, "t": 48, "b": 28})
+    return fig
 
 
 def create_skill_gap_chart(skill_gap: SkillGapResult) -> go.Figure:

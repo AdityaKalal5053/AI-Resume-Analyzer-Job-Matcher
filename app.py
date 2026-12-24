@@ -62,7 +62,7 @@ def main() -> None:
     st.set_page_config(
         page_title=APP_NAME,
         layout="wide",
-        initial_sidebar_state="expanded",
+        initial_sidebar_state="auto",
     )
 
     if "widget_nonce" not in st.session_state:
