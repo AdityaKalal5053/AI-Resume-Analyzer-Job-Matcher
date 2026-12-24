@@ -30,7 +30,9 @@ from resume_matcher.schemas import JobSpec, MatchResult, ParsedResume
 from resume_matcher.security import ResumeValidationError, sanitize_filename
 
 DEFAULT_ROLE_MODEL_PATH = MODELS_DIR / "role_classifier_e1.joblib"
-DEFAULT_LOCAL_HF_CACHE = Path(r"D:\hf_cache")
+DEFAULT_LOCAL_HF_CACHE = (
+    Path(r"D:\hf_cache") if os.name == "nt" else Path.home() / ".cache" / "huggingface"
+)
 
 
 @dataclass(frozen=True)
