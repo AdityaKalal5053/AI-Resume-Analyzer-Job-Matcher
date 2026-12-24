@@ -1,0 +1,268 @@
+{
+  "generated_utc": "2026-12-22T11:20:05.988434+00:00",
+  "source": {
+    "dataset_id": "opensporks/resumes",
+    "pinned_revision_sha": "ed4cb5f3fd1ce7e0a0e74e1a09c1a3b702c2c2eb",
+    "source_url": "https://huggingface.co/datasets/opensporks/resumes/resolve/ed4cb5f3fd1ce7e0a0e74e1a09c1a3b702c2c2eb/Resume/Resume.csv",
+    "upstream_kaggle_id": "snehaanbhawal/resume-dataset",
+    "upstream_origin": "Scraped mock/sample resumes from livecareer.com",
+    "license": "cc0-1.0"
+  },
+  "raw_file": {
+    "path": "data/raw/opensporks_resumes_Resume.csv",
+    "size_bytes": 56273235,
+    "sha256_before": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+    "sha256_after": "816a7cd985a9a41e3ce8d1e83cb7e1beb1e854a89c1cf1fd0d75494faaa0559d",
+    "unchanged": true,
+    "raw_rows": 2484,
+    "raw_columns": [
+      "ID",
+      "Resume_str",
+      "Resume_html",
+      "Category"
+    ]
+  },
+  "cleaning": {
+    "dropped_columns": [
+      "Resume_html"
+    ],
+    "min_word_count_threshold": 50,
+    "dropped_empty_or_short_rows": 1,
+    "dropped_exact_duplicates": 2,
+    "final_clean_rows": 2481,
+    "word_count_min": 113,
+    "word_count_median": 757,
+    "word_count_mean": 811.6,
+    "word_count_max": 5190
+  },
+  "near_duplicates": {
+    "policy": "retain_all_and_group_split_no_auto_delete",
+    "method": "TF-IDF (1-2 grams, max_features=20000, sublinear_tf=True, min_df=2) cosine >= 0.90 + Union-Find connected components",
+    "threshold": 0.9,
+    "near_dup_edges": 12,
+    "multi_doc_groups": 10,
+    "docs_in_multi_doc_groups": 21,
+    "max_group_size": 3,
+    "cross_category_edges": 0,
+    "cross_category_groups": 0,
+    "total_groups_for_splitting": 2470
+  },
+  "pii_redaction": {
+    "total_regex_replacements": 481,
+    "rows_with_redactions": 215,
+    "matching_rows_before": {
+      "email": 19,
+      "phone_us_like": 57,
+      "url_http_www": 99,
+      "profile_link": 21,
+      "profile_label": 1,
+      "street_address": 65,
+      "dob_with_value": 13,
+      "ssn_pattern": 0
+    },
+    "matching_rows_after_residual": {
+      "email": 0,
+      "phone_us_like": 0,
+      "url_http_www": 0,
+      "profile_link": 0,
+      "profile_label": 0,
+      "street_address": 0,
+      "dob_with_value": 0,
+      "ssn_pattern": 0
+    },
+    "dob_keyword_rows_before": 45,
+    "dob_keyword_rows_after_note": "32 rows still contain standalone DOB/date-of-birth keyword tokens without matching structured date values (manual spot-check recommended before external sharing)."
+  },
+  "splits": {
+    "random_state": 42,
+    "strategy": "Group-aware StratifiedShuffleSplit (70% train / 15% val / 15% test)",
+    "counts": {
+      "train": 1738,
+      "val": 371,
+      "test": 372
+    },
+    "categories_total": 24,
+    "categories_in_train": 24,
+    "categories_in_val": 24,
+    "categories_in_test": 24,
+    "cross_split_group_overlap": 0,
+    "cross_split_hash_overlap": 0,
+    "minority_classes_under_70_rows": {
+      "AGRICULTURE": {
+        "total": 63,
+        "train": 44,
+        "val": 10,
+        "test": 9
+      },
+      "AUTOMOBILE": {
+        "total": 36,
+        "train": 25,
+        "val": 6,
+        "test": 5
+      },
+      "BPO": {
+        "total": 22,
+        "train": 15,
+        "val": 4,
+        "test": 3
+      }
+    },
+    "per_category_splits": {
+      "ACCOUNTANT": {
+        "total": 118,
+        "train": 83,
+        "val": 17,
+        "test": 18
+      },
+      "ADVOCATE": {
+        "total": 118,
+        "train": 82,
+        "val": 17,
+        "test": 19
+      },
+      "AGRICULTURE": {
+        "total": 63,
+        "train": 44,
+        "val": 10,
+        "test": 9
+      },
+      "APPAREL": {
+        "total": 97,
+        "train": 68,
+        "val": 15,
+        "test": 14
+      },
+      "ARTS": {
+        "total": 103,
+        "train": 72,
+        "val": 16,
+        "test": 15
+      },
+      "AUTOMOBILE": {
+        "total": 36,
+        "train": 25,
+        "val": 6,
+        "test": 5
+      },
+      "AVIATION": {
+        "total": 116,
+        "train": 81,
+        "val": 17,
+        "test": 18
+      },
+      "BANKING": {
+        "total": 115,
+        "train": 81,
+        "val": 17,
+        "test": 17
+      },
+      "BPO": {
+        "total": 22,
+        "train": 15,
+        "val": 4,
+        "test": 3
+      },
+      "BUSINESS-DEVELOPMENT": {
+        "total": 119,
+        "train": 83,
+        "val": 18,
+        "test": 18
+      },
+      "CHEF": {
+        "total": 118,
+        "train": 83,
+        "val": 17,
+        "test": 18
+      },
+      "CONSTRUCTION": {
+        "total": 112,
+        "train": 78,
+        "val": 17,
+        "test": 17
+      },
+      "CONSULTANT": {
+        "total": 115,
+        "train": 81,
+        "val": 17,
+        "test": 17
+      },
+      "DESIGNER": {
+        "total": 107,
+        "train": 75,
+        "val": 16,
+        "test": 16
+      },
+      "DIGITAL-MEDIA": {
+        "total": 96,
+        "train": 67,
+        "val": 15,
+        "test": 14
+      },
+      "ENGINEERING": {
+        "total": 118,
+        "train": 83,
+        "val": 17,
+        "test": 18
+      },
+      "FINANCE": {
+        "total": 117,
+        "train": 82,
+        "val": 17,
+        "test": 18
+      },
+      "FITNESS": {
+        "total": 117,
+        "train": 82,
+        "val": 17,
+        "test": 18
+      },
+      "HEALTHCARE": {
+        "total": 115,
+        "train": 81,
+        "val": 17,
+        "test": 17
+      },
+      "HR": {
+        "total": 110,
+        "train": 77,
+        "val": 16,
+        "test": 17
+      },
+      "INFORMATION-TECHNOLOGY": {
+        "total": 120,
+        "train": 83,
+        "val": 19,
+        "test": 18
+      },
+      "PUBLIC-RELATIONS": {
+        "total": 111,
+        "train": 78,
+        "val": 17,
+        "test": 16
+      },
+      "SALES": {
+        "total": 116,
+        "train": 82,
+        "val": 17,
+        "test": 17
+      },
+      "TEACHER": {
+        "total": 102,
+        "train": 72,
+        "val": 15,
+        "test": 15
+      }
+    }
+  },
+  "outputs": {
+    "resumes_clean_csv": "data/processed/resumes_clean.csv",
+    "train_csv": "data/processed/train.csv",
+    "val_csv": "data/processed/val.csv",
+    "test_csv": "data/processed/test.csv",
+    "figures": [
+      "reports/figures/phase1b_category_distribution.png",
+      "reports/figures/phase1b_text_length_distribution.png",
+      "reports/figures/phase1b_pii_redaction_summary.png"
+    ]
+  }
+}

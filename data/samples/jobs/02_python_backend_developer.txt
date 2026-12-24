@@ -1,0 +1,21 @@
+[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Python Backend Developer (Junior to Mid)
+Company: Sample SaaS Engineering
+Experience Required: 1-3 years
+
+ABOUT THE ROLE
+Join our platform engineering team to design, test, and maintain high-reliability REST APIs powering customer analytics and workflow automation.
+
+REQUIRED SKILLS
+- 1+ years of experience building backend services in Python using FastAPI, Django, or Flask.
+- Solid understanding of REST API design, JSON validation (Pydantic preferred), and relational databases (PostgreSQL / SQL).
+- Hands-on experience writing automated unit and integration tests with pytest.
+- Familiarity with Docker, Git, and CI pipelines (such as GitHub Actions).
+
+PREFERRED SKILLS
+- Experience with Redis caching and asynchronous task queues.
+- Familiarity with SQLAlchemy ORM and SQL query plan tuning.
+- Basic Linux command-line fluency and OpenAPI documentation practices.
+
+EDUCATION
+Bachelor's degree in Computer Science, Software Engineering, or equivalent practical experience.

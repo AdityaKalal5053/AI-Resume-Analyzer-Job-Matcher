@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Career Switcher (QA Engineer Transitioning to Data Analytics)
+
+SUMMARY
+Quality Assurance Engineer with 3 years of software testing and SQL validation experience, actively transitioning into Data Analytics. Completed structured coursework in Python, pandas, Power BI, and dashboard design while applying analytical rigor to defect trends.
+
+TECHNICAL SKILLS
+SQL, MySQL, Python, pandas, Microsoft Excel, Power BI, Manual Testing, Automated Testing, Selenium, Jira, Regression Testing, Test Planning, API Testing, Postman, Data Cleaning, Communication, Agile, Scrum
+
+EXPERIENCE
+QA Engineer | Fictional Enterprise Apps | Feb 2022 - Present
+- Executed SQL verification queries across staging MySQL databases to validate ETL migration totals and identify 45+ data integrity defects before release.
+- Built weekly release-quality tracking reports in Excel and Power BI analyzing defect severity, turnaround time, and regression rates.
+- Maintained Selenium UI smoke tests and Postman API test collections inside Agile Scrum sprints.
+- Partnered with product owners to refine acceptance criteria and document edge cases clearly.
+
+TRANSITION PROJECTS
+- E-Commerce Returns Dashboard (Power BI, SQL, pandas): Cleaned a fictional order-returns dataset and built drill-down visuals by product category and return reason.
+- Customer Support Trend Notebook (Python, pandas, Matplotlib): Summarized monthly ticket volume spikes and created simple moving-average baselines.
+
+EDUCATION
+Bachelor of Science in Electronics | Demo Regional University | 2021

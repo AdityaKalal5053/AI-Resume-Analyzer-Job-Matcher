@@ -1,0 +1,125 @@
+{
+  "manifest_version": "1.0.0",
+  "dataset_synthetic": true,
+  "description": "Strictly synthetic demo resumes and job descriptions authored locally in Phase 1A for UI demos, pipeline smoke tests, and fictional PII-redaction unit testing. Not real-world candidate or employer data.",
+  "usage_restrictions": [
+    "Must be labeled as synthetic in UI and reports.",
+    "Must not be misrepresented as a real-world hiring dataset or evaluation benchmark."
+  ],
+  "resumes": [
+    {
+      "id": "SYN-RES-01",
+      "path": "resumes/01_data_scientist_strong.txt",
+      "role_family": "data_science_ml",
+      "experience_years_approx": 3.5,
+      "demo_scenario": "Strong match for ML Engineer JD (01_ml_engineer.txt).",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-02",
+      "path": "resumes/02_python_backend_junior.txt",
+      "role_family": "software_engineering",
+      "experience_years_approx": 1.0,
+      "demo_scenario": "Strong junior match for Python Backend JD (02_python_backend_developer.txt).",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-03",
+      "path": "resumes/03_frontend_react_mid.txt",
+      "role_family": "frontend_fullstack",
+      "experience_years_approx": 4.0,
+      "demo_scenario": "Strong match for Full-Stack / React JD (03_fullstack_react_engineer.txt).",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-04",
+      "path": "resumes/04_data_analyst_bi.txt",
+      "role_family": "data_engineering",
+      "experience_years_approx": 2.0,
+      "demo_scenario": "Strong match for Data Analyst SQL & BI JD (04_data_analyst_sql_bi.txt).",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-05",
+      "path": "resumes/05_devops_cloud_senior.txt",
+      "role_family": "cloud_devops",
+      "experience_years_approx": 5.0,
+      "demo_scenario": "Strong match for Cloud & DevOps JD (05_cloud_devops_engineer.txt).",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-06",
+      "path": "resumes/06_cs_graduate_fresher.txt",
+      "role_family": "software_engineering",
+      "experience_years_approx": 0.0,
+      "demo_scenario": "Fresher/internship profile with academic projects; partial/weak match against mid-level JDs.",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-07",
+      "path": "resumes/07_career_switcher_qa_to_data.txt",
+      "role_family": "qa_testing",
+      "experience_years_approx": 3.0,
+      "demo_scenario": "Career switcher (QA to Data Analytics); partial match for Data Analyst JD.",
+      "contains_fictional_pii": false,
+      "synthetic": true
+    },
+    {
+      "id": "SYN-RES-08",
+      "path": "resumes/08_marketing_mismatch_with_fictional_pii.txt",
+      "role_family": "product_business",
+      "experience_years_approx": 4.5,
+      "demo_scenario": "Domain mismatch for engineering JDs plus strictly fictional PII (example.com, 555-0199) for Phase 2 redaction testing.",
+      "contains_fictional_pii": true,
+      "synthetic": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "SYN-JD-01",
+      "path": "jobs/01_ml_engineer.txt",
+      "role_family": "data_science_ml",
+      "min_experience_years": 3.0,
+      "title": "Machine Learning Engineer (Mid-Level)",
+      "synthetic": true
+    },
+    {
+      "id": "SYN-JD-02",
+      "path": "jobs/02_python_backend_developer.txt",
+      "role_family": "software_engineering",
+      "min_experience_years": 1.0,
+      "title": "Python Backend Developer (Junior to Mid)",
+      "synthetic": true
+    },
+    {
+      "id": "SYN-JD-03",
+      "path": "jobs/03_fullstack_react_engineer.txt",
+      "role_family": "frontend_fullstack",
+      "min_experience_years": 3.0,
+      "title": "Full-Stack / React Frontend Engineer",
+      "synthetic": true
+    },
+    {
+      "id": "SYN-JD-04",
+      "path": "jobs/04_data_analyst_sql_bi.txt",
+      "role_family": "data_engineering",
+      "min_experience_years": 2.0,
+      "title": "Data Analyst (SQL & BI)",
+      "synthetic": true
+    },
+    {
+      "id": "SYN-JD-05",
+      "path": "jobs/05_cloud_devops_engineer.txt",
+      "role_family": "cloud_devops",
+      "min_experience_years": 4.0,
+      "title": "Cloud & DevOps Engineer",
+      "synthetic": true
+    }
+  ]
+}

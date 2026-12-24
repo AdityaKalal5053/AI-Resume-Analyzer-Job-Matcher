@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.resume-matcher/schemas/benchmark_record.schema.json",
+  "title": "Resume-JD Relevance Benchmark Record",
+  "description": "Schema for one annotated resume-job-description relevance pair (grades 0-3). Template rows must set synthetic=true and is_template=true.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pair_id",
+    "resume_id",
+    "jd_id",
+    "role_family",
+    "resume_text",
+    "jd_text",
+    "jd_required_skills",
+    "jd_preferred_skills",
+    "relevance_grade",
+    "annotator_rationale",
+    "source_type",
+    "synthetic",
+    "is_template",
+    "provenance_note",
+    "pii_checked",
+    "dedup_hash"
+  ],
+  "properties": {
+    "pair_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[0-9]{3}$"
+    },
+    "resume_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jd_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role_family": {
+      "type": "string",
+      "enum": [
+        "data_science_ml",
+        "software_engineering",
+        "frontend_fullstack",
+        "data_engineering",
+        "cloud_devops",
+        "qa_testing",
+        "cybersecurity",
+        "product_business",
+        "cross_domain"
+      ]
+    },
+    "resume_text": {
+      "type": "string",
+      "minLength": 50
+    },
+    "jd_text": {
+      "type": "string",
+      "minLength": 50
+    },
+    "jd_required_skills": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "jd_preferred_skills": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "relevance_grade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "annotator_rationale": {
+      "type": "string",
+      "minLength": 10
+    },
+    "source_type": {
+      "type": "string",
+      "enum": ["synthetic_template", "synthetic_authored", "public_anonymized"]
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "is_template": {
+      "type": "boolean"
+    },
+    "provenance_note": {
+      "type": "string",
+      "minLength": 5
+    },
+    "pii_checked": {
+      "type": "boolean"
+    },
+    "dedup_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

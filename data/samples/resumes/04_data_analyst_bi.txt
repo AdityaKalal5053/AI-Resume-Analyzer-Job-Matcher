@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Data Analyst (SQL & BI)
+
+SUMMARY
+Detail-oriented Data Analyst with 2 years of experience turning operational and sales data into executive-ready BI dashboards, automated SQL reports, and clear business insights for cross-functional stakeholders.
+
+TECHNICAL SKILLS
+SQL, PostgreSQL, MySQL, Microsoft Excel, Power BI, Tableau, DAX, Python, pandas, Google Sheets, Data Visualization, ETL, Data Cleaning, KPI Reporting, Statistical Analysis, Stakeholder Management, Business Intelligence
+
+EXPERIENCE
+Data Analyst | Fictional Commerce Group | May 2023 - Present
+- Designed interactive Power BI and Tableau dashboards tracking monthly recurring revenue, cohort retention, and regional fulfillment SLAs.
+- Wrote reusable PostgreSQL CTEs and window-function queries to reconcile daily order discrepancies across three operational tables.
+- Automated recurring Excel pivot workflows using pandas scripts, saving analysts roughly 5 hours each week.
+- Presented weekly variance analyses and pricing experiment takeaways to finance and operations managers.
+
+Business Analytics Intern | Sample Logistics Co. | Sep 2022 - Apr 2023
+- Cleaned historical shipment CSV exports and documented data dictionary definitions for 40+ KPI metrics.
+- Built route-delay heatmaps in Power BI to highlight seasonal bottlenecks.
+
+EDUCATION
+Bachelor of Science in Statistics | Sample Valley University | 2022

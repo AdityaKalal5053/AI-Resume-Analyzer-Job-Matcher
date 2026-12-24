@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Full-Stack / React Frontend Engineer
+Company: Demo Web Products
+Experience Required: 3+ years
+
+ABOUT THE ROLE
+We need a user-focused engineer to lead UI component architecture, maintain responsive accessibility standards, and integrate modern REST and GraphQL APIs across our web suite.
+
+REQUIRED SKILLS
+- 3+ years of professional frontend development with React, TypeScript, and JavaScript.
+- Strong proficiency in HTML5, CSS3, Tailwind CSS, and modern state management (Redux or similar).
+- Experience consuming REST API and GraphQL endpoints, plus familiarity with Node.js and Express.js.
+- Commitment to automated frontend testing (Jest, Cypress, or Playwright).
+- Understanding of Web Accessibility (WCAG) and responsive design principles.
+
+PREFERRED SKILLS
+- Next.js and Vite build optimization experience.
+- Collaboration with UX teams in Figma.
+- Performance tuning for Core Web Vitals.
+
+EDUCATION
+Bachelor's degree in Information Technology, Computer Science, or equivalent portfolio experience.

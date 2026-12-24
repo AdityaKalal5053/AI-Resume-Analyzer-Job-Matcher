@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Cloud & DevOps Engineer
+Company: Mock Infrastructure Group
+Experience Required: 4+ years
+
+ABOUT THE ROLE
+Own cloud reliability, Infrastructure as Code automation, container orchestration, and observability tooling across multi-environment production workloads.
+
+REQUIRED SKILLS
+- 4+ years of hands-on DevOps or SRE experience managing AWS cloud environments.
+- Deep experience with Terraform (Infrastructure as Code), Docker, Kubernetes, and Helm.
+- Strong CI/CD automation skills using GitHub Actions, GitLab CI, or Jenkins.
+- Solid Linux administration, Bash scripting, and Python automation capabilities.
+- Experience configuring monitoring/alerting stacks with Prometheus and Grafana.
+
+PREFERRED SKILLS
+- Configuration management with Ansible and reverse proxies like Nginx.
+- Knowledge of IAM least-privilege policies, VPC networking, and TLS rotation.
+- OpenTelemetry instrumentation and incident management experience.
+
+EDUCATION
+Bachelor's degree in Computer Engineering, Systems Engineering, or equivalent experience.

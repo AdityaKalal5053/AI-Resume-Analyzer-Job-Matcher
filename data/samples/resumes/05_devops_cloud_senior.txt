@@ -1,0 +1,25 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Senior Cloud & DevOps Engineer
+
+SUMMARY
+Site reliability and DevOps engineer with 5 years of experience automating multi-environment cloud infrastructure, Kubernetes deployments, CI/CD delivery pipelines, and observability stacks with a strong focus on security and uptime.
+
+TECHNICAL SKILLS
+AWS, Terraform, Kubernetes, Docker, Helm, Linux, Bash, Python, GitHub Actions, Jenkins, GitLab CI, CI/CD, Prometheus, Grafana, OpenTelemetry, Ansible, Nginx, IAM, VPC, Networking, Incident Management, Infrastructure as Code
+
+EXPERIENCE
+Senior DevOps Engineer | Demo Cloud Systems | Apr 2022 - Present
+- Provisioned reproducible AWS environments (VPC, EKS, RDS, S3, IAM least-privilege roles) using modular Terraform stacks across dev, staging, and production.
+- Migrated 18 microservices from manual VM scripts to Helm-managed Kubernetes deployments with automated canary rollbacks.
+- Reduced deployment lead time by 60% by standardizing GitHub Actions CI/CD templates with container vulnerability scanning.
+- Maintained Prometheus, Grafana, and alerting SLO dashboards; led blameless post-incident reviews that decreased repeat paging incidents by 30%.
+
+DevOps Engineer | Fictional Hosting Inc. | Jun 2020 - Mar 2022
+- Built Jenkins and Ansible automation for Linux patch management, TLS certificate rotation, and automated backup verification.
+- Scripted log archival and cost-anomaly checks in Python and Bash, trimming idle cloud compute spend by 22%.
+
+EDUCATION
+Bachelor of Science in Computer Systems | Sample Technical University | 2019
+
+CERTIFICATIONS
+- Certified Cloud Practitioner (Fictional Placeholder Cert) | 2021

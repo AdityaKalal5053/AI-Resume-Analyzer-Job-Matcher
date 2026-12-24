@@ -1,0 +1,20 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Computer Science Graduate / Fresher (0 Years Full-Time)
+
+SUMMARY
+Recent Computer Science graduate seeking an entry-level software engineering or junior data/ML internship role. Strong academic foundation in Python, data structures, algorithms, SQL, and collaborative Git workflows.
+
+TECHNICAL SKILLS
+Python, Java, C++, SQL, HTML5, CSS3, Git, GitHub, scikit-learn, pandas, NumPy, Flask, Data Structures, Algorithms, Object-Oriented Programming, Problem Solving, Teamwork
+
+EDUCATION
+Bachelor of Technology in Computer Science | Sample Public University | 2026
+Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Machine Learning Fundamentals, Computer Networks.
+
+ACADEMIC PROJECTS
+- Library Management Web App (Flask, SQLite, HTML5, CSS3): Built book borrowing, return tracking, and role-based login with basic unit tests.
+- Student Performance Predictor (Python, pandas, scikit-learn): Compared Decision Tree and Logistic Regression classifiers on a classroom dataset and visualized feature importance with Matplotlib.
+- Sorting Algorithm Visualizer (Java): Interactive desktop tool illustrating merge sort, quicksort, and binary search steps.
+
+EXTRACURRICULAR
+- Peer Coding Club Volunteer: Assisted first-year students with debugging Python assignments and basic Git pull requests.

@@ -1,0 +1,78 @@
+# Secrets, keys & environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+*secret*.json
+*token*.json
+
+# Virtual & Conda environments
+.venv/
+venv/
+env/
+conda-env/
+conda_envs/
+__pypackages__/
+
+# Python cache, coverage & notebook artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local model & Hugging Face caches
+hf_cache/
+.cache/
+.huggingface/
+
+# Local raw & processed resume datasets (keep placeholders & aggregate prep_summary.json)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+!data/processed/.gitkeep
+!data/processed/prep_summary.json
+
+# Trained model binaries (top-level & nested; keep placeholder & aggregate metrics JSON)
+models/**/*.joblib
+models/**/*.pkl
+models/**/*.pt
+models/**/*.pth
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.onnx
+**/*.pkl
+**/*.pt
+**/*.pth
+**/*.safetensors
+**/*.bin
+!models/.gitkeep
+
+# Local user-downloaded exports & temporary drafts (avoid blanket *.pdf / *.json)
+reports/tmp/
+reports/exports/
+resume_match_report.*
+resume_match_breakdown.csv
+batch_resume_ranking.csv
+*.tmp
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

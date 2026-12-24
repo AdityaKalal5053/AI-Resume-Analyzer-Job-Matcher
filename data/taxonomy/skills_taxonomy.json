@@ -1,0 +1,4797 @@
+[
+  {
+    "skill_id": "SKL-0001",
+    "canonical_name": "python",
+    "display_name": "Python",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing"
+    ],
+    "aliases": [
+      "python3",
+      "py",
+      "python programming"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Guarded due to short alias py."
+  },
+  {
+    "skill_id": "SKL-0002",
+    "canonical_name": "r",
+    "display_name": "R",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [
+      "r language",
+      "r programming"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "R"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Single-letter token; case-sensitive guard."
+  },
+  {
+    "skill_id": "SKL-0003",
+    "canonical_name": "c",
+    "display_name": "C",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "c language",
+      "c programming"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "C"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Single-letter token; case-sensitive guard."
+  },
+  {
+    "skill_id": "SKL-0004",
+    "canonical_name": "c++",
+    "display_name": "C++",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "cpp"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short punctuation-sensitive token."
+  },
+  {
+    "skill_id": "SKL-0005",
+    "canonical_name": "c#",
+    "display_name": "C#",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "csharp",
+      "c sharp"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short punctuation-sensitive token."
+  },
+  {
+    "skill_id": "SKL-0006",
+    "canonical_name": "go",
+    "display_name": "Go",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "golang"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Go"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Ambiguous English verb; case-sensitive guard."
+  },
+  {
+    "skill_id": "SKL-0007",
+    "canonical_name": "java",
+    "display_name": "Java",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "java se",
+      "core java"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Guarded to avoid substring match with JavaScript."
+  },
+  {
+    "skill_id": "SKL-0008",
+    "canonical_name": "javascript",
+    "display_name": "JavaScript",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "js",
+      "ecmascript"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Guarded due to short alias js."
+  },
+  {
+    "skill_id": "SKL-0009",
+    "canonical_name": "typescript",
+    "display_name": "TypeScript",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "ts"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Guarded due to short alias ts."
+  },
+  {
+    "skill_id": "SKL-0010",
+    "canonical_name": "rust",
+    "display_name": "Rust",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "rustlang"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0011",
+    "canonical_name": "scala",
+    "display_name": "Scala",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_engineering",
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0012",
+    "canonical_name": "kotlin",
+    "display_name": "Kotlin",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0013",
+    "canonical_name": "swift",
+    "display_name": "Swift",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "swift language"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Swift"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Ambiguous English adjective."
+  },
+  {
+    "skill_id": "SKL-0014",
+    "canonical_name": "php",
+    "display_name": "PHP",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "php8"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "PHP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0015",
+    "canonical_name": "ruby",
+    "display_name": "Ruby",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "ruby on rails",
+      "ror"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias ror."
+  },
+  {
+    "skill_id": "SKL-0016",
+    "canonical_name": "bash",
+    "display_name": "Bash",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "cloud_devops",
+      "data_engineering",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "shell scripting",
+      "sh"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias sh."
+  },
+  {
+    "skill_id": "SKL-0017",
+    "canonical_name": "powershell",
+    "display_name": "PowerShell",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "ps1",
+      "pwsh"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0018",
+    "canonical_name": "sql",
+    "display_name": "SQL",
+    "skill_type": "technical",
+    "domain_group": "query_language",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "software_engineering",
+      "product_business",
+      "qa_testing"
+    ],
+    "aliases": [
+      "structured query language"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SQL"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Core query acronym."
+  },
+  {
+    "skill_id": "SKL-0019",
+    "canonical_name": "sas",
+    "display_name": "SAS",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "sas programming"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SAS"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0020",
+    "canonical_name": "matlab",
+    "display_name": "MATLAB",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0021",
+    "canonical_name": "julia",
+    "display_name": "Julia",
+    "skill_type": "technical",
+    "domain_group": "programming_language",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "julia language"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Julia"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Can collide with given names."
+  },
+  {
+    "skill_id": "SKL-0022",
+    "canonical_name": "machine learning",
+    "display_name": "Machine Learning",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "ml"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ML"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias ml."
+  },
+  {
+    "skill_id": "SKL-0023",
+    "canonical_name": "deep learning",
+    "display_name": "Deep Learning",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "dl",
+      "neural networks"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "DL"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias dl."
+  },
+  {
+    "skill_id": "SKL-0024",
+    "canonical_name": "artificial intelligence",
+    "display_name": "Artificial Intelligence",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "ai"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "AI"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias ai."
+  },
+  {
+    "skill_id": "SKL-0025",
+    "canonical_name": "natural language processing",
+    "display_name": "Natural Language Processing",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "nlp"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "NLP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias nlp."
+  },
+  {
+    "skill_id": "SKL-0026",
+    "canonical_name": "computer vision",
+    "display_name": "Computer Vision",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "cv",
+      "image processing"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CV"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias cv can mean curriculum vitae."
+  },
+  {
+    "skill_id": "SKL-0027",
+    "canonical_name": "large language models",
+    "display_name": "Large Language Models",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "llm",
+      "llms"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "LLM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0028",
+    "canonical_name": "retrieval augmented generation",
+    "display_name": "Retrieval-Augmented Generation",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "rag"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "RAG"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0029",
+    "canonical_name": "prompt engineering",
+    "display_name": "Prompt Engineering",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0030",
+    "canonical_name": "feature engineering",
+    "display_name": "Feature Engineering",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0031",
+    "canonical_name": "model evaluation",
+    "display_name": "Model Evaluation",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "cross-validation",
+      "cross validation"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0032",
+    "canonical_name": "hyperparameter tuning",
+    "display_name": "Hyperparameter Tuning",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "grid search",
+      "optuna"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0033",
+    "canonical_name": "supervised learning",
+    "display_name": "Supervised Learning",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "classification",
+      "regression"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0034",
+    "canonical_name": "unsupervised learning",
+    "display_name": "Unsupervised Learning",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "clustering",
+      "dimensionality reduction"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0035",
+    "canonical_name": "time series forecasting",
+    "display_name": "Time Series Forecasting",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "time series",
+      "forecasting"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0036",
+    "canonical_name": "recommendation systems",
+    "display_name": "Recommendation Systems",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "recommender systems"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0037",
+    "canonical_name": "a/b testing",
+    "display_name": "A/B Testing",
+    "skill_type": "domain",
+    "domain_group": "statistics",
+    "role_families": [
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "ab testing",
+      "split testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0038",
+    "canonical_name": "hypothesis testing",
+    "display_name": "Hypothesis Testing",
+    "skill_type": "domain",
+    "domain_group": "statistics",
+    "role_families": [
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "statistical testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0039",
+    "canonical_name": "statistical analysis",
+    "display_name": "Statistical Analysis",
+    "skill_type": "domain",
+    "domain_group": "statistics",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "statistics",
+      "applied statistics"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0040",
+    "canonical_name": "probability theory",
+    "display_name": "Probability Theory",
+    "skill_type": "domain",
+    "domain_group": "statistics",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "bayesian statistics"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0041",
+    "canonical_name": "semantic search",
+    "display_name": "Semantic Search",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "dense retrieval",
+      "vector search"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0042",
+    "canonical_name": "named entity recognition",
+    "display_name": "Named Entity Recognition",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "ner"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "NER"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0043",
+    "canonical_name": "sentiment analysis",
+    "display_name": "Sentiment Analysis",
+    "skill_type": "domain",
+    "domain_group": "ai_ml",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "opinion mining"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0044",
+    "canonical_name": "scikit-learn",
+    "display_name": "scikit-learn",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0045",
+    "canonical_name": "pytorch",
+    "display_name": "PyTorch",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "torch"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0046",
+    "canonical_name": "tensorflow",
+    "display_name": "TensorFlow",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "tf"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "TF"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias tf."
+  },
+  {
+    "skill_id": "SKL-0047",
+    "canonical_name": "keras",
+    "display_name": "Keras",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0048",
+    "canonical_name": "xgboost",
+    "display_name": "XGBoost",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "extreme gradient boosting"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0049",
+    "canonical_name": "lightgbm",
+    "display_name": "LightGBM",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "lgbm"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0050",
+    "canonical_name": "catboost",
+    "display_name": "CatBoost",
+    "skill_type": "tool",
+    "domain_group": "ml_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0051",
+    "canonical_name": "spacy",
+    "display_name": "spaCy",
+    "skill_type": "tool",
+    "domain_group": "nlp_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0052",
+    "canonical_name": "nltk",
+    "display_name": "NLTK",
+    "skill_type": "tool",
+    "domain_group": "nlp_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "natural language toolkit"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0053",
+    "canonical_name": "hugging face transformers",
+    "display_name": "Hugging Face Transformers",
+    "skill_type": "tool",
+    "domain_group": "nlp_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "huggingface",
+      "transformers library"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0054",
+    "canonical_name": "sentence transformers",
+    "display_name": "Sentence Transformers",
+    "skill_type": "tool",
+    "domain_group": "nlp_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "sbert",
+      "all-minilm-l6-v2"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0055",
+    "canonical_name": "langchain",
+    "display_name": "LangChain",
+    "skill_type": "tool",
+    "domain_group": "genai_tool",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0056",
+    "canonical_name": "faiss",
+    "display_name": "FAISS",
+    "skill_type": "tool",
+    "domain_group": "vector_db",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0057",
+    "canonical_name": "chromadb",
+    "display_name": "ChromaDB",
+    "skill_type": "tool",
+    "domain_group": "vector_db",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [
+      "chroma vector db"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0058",
+    "canonical_name": "pinecone",
+    "display_name": "Pinecone",
+    "skill_type": "tool",
+    "domain_group": "vector_db",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0059",
+    "canonical_name": "opencv",
+    "display_name": "OpenCV",
+    "skill_type": "tool",
+    "domain_group": "cv_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "open cv"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0060",
+    "canonical_name": "pandas",
+    "display_name": "pandas",
+    "skill_type": "tool",
+    "domain_group": "data_library",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0061",
+    "canonical_name": "numpy",
+    "display_name": "NumPy",
+    "skill_type": "tool",
+    "domain_group": "data_library",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [
+      "np"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias np."
+  },
+  {
+    "skill_id": "SKL-0062",
+    "canonical_name": "scipy",
+    "display_name": "SciPy",
+    "skill_type": "tool",
+    "domain_group": "data_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0063",
+    "canonical_name": "statsmodels",
+    "display_name": "statsmodels",
+    "skill_type": "tool",
+    "domain_group": "data_library",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0064",
+    "canonical_name": "mlflow",
+    "display_name": "MLflow",
+    "skill_type": "tool",
+    "domain_group": "mlops",
+    "role_families": [
+      "data_science_ml",
+      "cloud_devops"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0065",
+    "canonical_name": "weights and biases",
+    "display_name": "Weights & Biases",
+    "skill_type": "tool",
+    "domain_group": "mlops",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [
+      "wandb",
+      "w&b"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0066",
+    "canonical_name": "kubeflow",
+    "display_name": "Kubeflow",
+    "skill_type": "tool",
+    "domain_group": "mlops",
+    "role_families": [
+      "data_science_ml",
+      "cloud_devops"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0067",
+    "canonical_name": "jupyter",
+    "display_name": "Jupyter",
+    "skill_type": "tool",
+    "domain_group": "notebook",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [
+      "jupyter notebook",
+      "jupyterlab"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0068",
+    "canonical_name": "matplotlib",
+    "display_name": "Matplotlib",
+    "skill_type": "tool",
+    "domain_group": "visualization",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0069",
+    "canonical_name": "seaborn",
+    "display_name": "Seaborn",
+    "skill_type": "tool",
+    "domain_group": "visualization",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0070",
+    "canonical_name": "plotly",
+    "display_name": "Plotly",
+    "skill_type": "tool",
+    "domain_group": "visualization",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "plotly express"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0071",
+    "canonical_name": "streamlit",
+    "display_name": "Streamlit",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0072",
+    "canonical_name": "gradio",
+    "display_name": "Gradio",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0073",
+    "canonical_name": "rapidfuzz",
+    "display_name": "RapidFuzz",
+    "skill_type": "tool",
+    "domain_group": "nlp_library",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering"
+    ],
+    "aliases": [
+      "fuzzy matching",
+      "fuzzywuzzy"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0074",
+    "canonical_name": "postgresql",
+    "display_name": "PostgreSQL",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "postgres",
+      "psql"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0075",
+    "canonical_name": "mysql",
+    "display_name": "MySQL",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "qa_testing"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0076",
+    "canonical_name": "sqlite",
+    "display_name": "SQLite",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml",
+      "qa_testing"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0077",
+    "canonical_name": "microsoft sql server",
+    "display_name": "Microsoft SQL Server",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering"
+    ],
+    "aliases": [
+      "mssql",
+      "sql server",
+      "t-sql"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0078",
+    "canonical_name": "oracle database",
+    "display_name": "Oracle Database",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering"
+    ],
+    "aliases": [
+      "oracle sql",
+      "pl/sql"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0079",
+    "canonical_name": "mongodb",
+    "display_name": "MongoDB",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "mongo",
+      "nosql document db"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0080",
+    "canonical_name": "redis",
+    "display_name": "Redis",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "redis cache"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0081",
+    "canonical_name": "elasticsearch",
+    "display_name": "Elasticsearch",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "elastic search",
+      "opensearch"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0082",
+    "canonical_name": "cassandra",
+    "display_name": "Apache Cassandra",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0083",
+    "canonical_name": "dynamodb",
+    "display_name": "Amazon DynamoDB",
+    "skill_type": "tool",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops",
+      "data_engineering"
+    ],
+    "aliases": [
+      "dynamo db"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0084",
+    "canonical_name": "snowflake",
+    "display_name": "Snowflake",
+    "skill_type": "tool",
+    "domain_group": "data_warehouse",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0085",
+    "canonical_name": "bigquery",
+    "display_name": "Google BigQuery",
+    "skill_type": "tool",
+    "domain_group": "data_warehouse",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "big query"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0086",
+    "canonical_name": "amazon redshift",
+    "display_name": "Amazon Redshift",
+    "skill_type": "tool",
+    "domain_group": "data_warehouse",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [
+      "redshift"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0087",
+    "canonical_name": "databricks",
+    "display_name": "Databricks",
+    "skill_type": "tool",
+    "domain_group": "data_platform",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "lakehouse"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0088",
+    "canonical_name": "apache spark",
+    "display_name": "Apache Spark",
+    "skill_type": "tool",
+    "domain_group": "big_data",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "pyspark",
+      "spark sql"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0089",
+    "canonical_name": "apache kafka",
+    "display_name": "Apache Kafka",
+    "skill_type": "tool",
+    "domain_group": "streaming",
+    "role_families": [
+      "data_engineering",
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "kafka"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0090",
+    "canonical_name": "apache airflow",
+    "display_name": "Apache Airflow",
+    "skill_type": "tool",
+    "domain_group": "orchestration",
+    "role_families": [
+      "data_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "airflow"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0091",
+    "canonical_name": "apache flink",
+    "display_name": "Apache Flink",
+    "skill_type": "tool",
+    "domain_group": "streaming",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0092",
+    "canonical_name": "apache hadoop",
+    "display_name": "Apache Hadoop",
+    "skill_type": "tool",
+    "domain_group": "big_data",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [
+      "hadoop",
+      "hdfs"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0093",
+    "canonical_name": "dbt",
+    "display_name": "dbt",
+    "skill_type": "tool",
+    "domain_group": "data_transformation",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [
+      "data build tool"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "dbt"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0094",
+    "canonical_name": "etl",
+    "display_name": "ETL",
+    "skill_type": "domain",
+    "domain_group": "data_engineering",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml",
+      "qa_testing"
+    ],
+    "aliases": [
+      "extract transform load",
+      "data pipeline"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ETL"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0095",
+    "canonical_name": "elt",
+    "display_name": "ELT",
+    "skill_type": "domain",
+    "domain_group": "data_engineering",
+    "role_families": [
+      "data_engineering"
+    ],
+    "aliases": [
+      "extract load transform"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ELT"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0096",
+    "canonical_name": "data modeling",
+    "display_name": "Data Modeling",
+    "skill_type": "domain",
+    "domain_group": "data_engineering",
+    "role_families": [
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "star schema",
+      "dimensional modeling"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0097",
+    "canonical_name": "data warehousing",
+    "display_name": "Data Warehousing",
+    "skill_type": "domain",
+    "domain_group": "data_engineering",
+    "role_families": [
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "data warehouse"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0098",
+    "canonical_name": "data cleaning",
+    "display_name": "Data Cleaning",
+    "skill_type": "domain",
+    "domain_group": "data_engineering",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "data wrangling",
+      "data preprocessing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0099",
+    "canonical_name": "data visualization",
+    "display_name": "Data Visualization",
+    "skill_type": "domain",
+    "domain_group": "analytics",
+    "role_families": [
+      "data_science_ml",
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "dashboarding"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0100",
+    "canonical_name": "business intelligence",
+    "display_name": "Business Intelligence",
+    "skill_type": "domain",
+    "domain_group": "analytics",
+    "role_families": [
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "bi"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "BI"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias bi."
+  },
+  {
+    "skill_id": "SKL-0101",
+    "canonical_name": "power bi",
+    "display_name": "Power BI",
+    "skill_type": "tool",
+    "domain_group": "bi_tool",
+    "role_families": [
+      "data_engineering",
+      "product_business",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "powerbi"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0102",
+    "canonical_name": "dax",
+    "display_name": "DAX",
+    "skill_type": "technical",
+    "domain_group": "bi_tool",
+    "role_families": [
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "data analysis expressions"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "DAX"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0103",
+    "canonical_name": "tableau",
+    "display_name": "Tableau",
+    "skill_type": "tool",
+    "domain_group": "bi_tool",
+    "role_families": [
+      "data_engineering",
+      "product_business",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "tableau desktop"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0104",
+    "canonical_name": "looker",
+    "display_name": "Looker",
+    "skill_type": "tool",
+    "domain_group": "bi_tool",
+    "role_families": [
+      "data_engineering",
+      "product_business"
+    ],
+    "aliases": [
+      "looker studio"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0105",
+    "canonical_name": "microsoft excel",
+    "display_name": "Microsoft Excel",
+    "skill_type": "tool",
+    "domain_group": "spreadsheet",
+    "role_families": [
+      "product_business",
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "excel",
+      "pivot tables",
+      "vlookup"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0106",
+    "canonical_name": "google sheets",
+    "display_name": "Google Sheets",
+    "skill_type": "tool",
+    "domain_group": "spreadsheet",
+    "role_families": [
+      "product_business",
+      "data_engineering"
+    ],
+    "aliases": [
+      "gsheets"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0107",
+    "canonical_name": "sqlalchemy",
+    "display_name": "SQLAlchemy",
+    "skill_type": "tool",
+    "domain_group": "orm",
+    "role_families": [
+      "software_engineering",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0108",
+    "canonical_name": "database optimization",
+    "display_name": "Database Optimization",
+    "skill_type": "domain",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering",
+      "data_engineering"
+    ],
+    "aliases": [
+      "query optimization",
+      "indexing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0109",
+    "canonical_name": "fastapi",
+    "display_name": "FastAPI",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "fast api"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0110",
+    "canonical_name": "django",
+    "display_name": "Django",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "django rest framework",
+      "drf"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0111",
+    "canonical_name": "flask",
+    "display_name": "Flask",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0112",
+    "canonical_name": "spring boot",
+    "display_name": "Spring Boot",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "springboot"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0113",
+    "canonical_name": "node.js",
+    "display_name": "Node.js",
+    "skill_type": "tool",
+    "domain_group": "runtime",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "nodejs",
+      "node js"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0114",
+    "canonical_name": "express.js",
+    "display_name": "Express.js",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "expressjs",
+      "express api"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0115",
+    "canonical_name": "nestjs",
+    "display_name": "NestJS",
+    "skill_type": "tool",
+    "domain_group": "web_framework",
+    "role_families": [
+      "software_engineering",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "nest.js"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0116",
+    "canonical_name": ".net",
+    "display_name": ".NET",
+    "skill_type": "tool",
+    "domain_group": "framework",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "dotnet",
+      "asp.net core"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Punctuation-sensitive short token."
+  },
+  {
+    "skill_id": "SKL-0117",
+    "canonical_name": "rest api",
+    "display_name": "REST API",
+    "skill_type": "technical",
+    "domain_group": "api_design",
+    "role_families": [
+      "software_engineering",
+      "frontend_fullstack",
+      "qa_testing",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "restful api",
+      "rest apis",
+      "api"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "API"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias api."
+  },
+  {
+    "skill_id": "SKL-0118",
+    "canonical_name": "graphql",
+    "display_name": "GraphQL",
+    "skill_type": "technical",
+    "domain_group": "api_design",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "apollo graphql"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0119",
+    "canonical_name": "grpc",
+    "display_name": "gRPC",
+    "skill_type": "technical",
+    "domain_group": "api_design",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "protocol buffers",
+      "protobuf"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0120",
+    "canonical_name": "openapi",
+    "display_name": "OpenAPI",
+    "skill_type": "technical",
+    "domain_group": "api_design",
+    "role_families": [
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "swagger"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0121",
+    "canonical_name": "pydantic",
+    "display_name": "Pydantic",
+    "skill_type": "tool",
+    "domain_group": "validation",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0122",
+    "canonical_name": "microservices",
+    "display_name": "Microservices",
+    "skill_type": "domain",
+    "domain_group": "architecture",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "microservice architecture"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0123",
+    "canonical_name": "system design",
+    "display_name": "System Design",
+    "skill_type": "domain",
+    "domain_group": "architecture",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "distributed systems"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0124",
+    "canonical_name": "object-oriented programming",
+    "display_name": "Object-Oriented Programming",
+    "skill_type": "domain",
+    "domain_group": "software_fundamentals",
+    "role_families": [
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "oop"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "OOP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0125",
+    "canonical_name": "data structures",
+    "display_name": "Data Structures",
+    "skill_type": "domain",
+    "domain_group": "software_fundamentals",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "dsa"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "DSA"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0126",
+    "canonical_name": "algorithms",
+    "display_name": "Algorithms",
+    "skill_type": "domain",
+    "domain_group": "software_fundamentals",
+    "role_families": [
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "algorithmic problem solving"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0127",
+    "canonical_name": "design patterns",
+    "display_name": "Design Patterns",
+    "skill_type": "domain",
+    "domain_group": "software_fundamentals",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "solid principles"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0128",
+    "canonical_name": "orm",
+    "display_name": "ORM",
+    "skill_type": "domain",
+    "domain_group": "database",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "object relational mapping"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ORM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0129",
+    "canonical_name": "jwt",
+    "display_name": "JWT",
+    "skill_type": "technical",
+    "domain_group": "auth",
+    "role_families": [
+      "software_engineering",
+      "cybersecurity",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "json web token",
+      "json web tokens"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "JWT"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0130",
+    "canonical_name": "oauth2",
+    "display_name": "OAuth 2.0",
+    "skill_type": "technical",
+    "domain_group": "auth",
+    "role_families": [
+      "software_engineering",
+      "cybersecurity",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "oauth",
+      "oidc",
+      "openid connect"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0131",
+    "canonical_name": "json",
+    "display_name": "JSON",
+    "skill_type": "technical",
+    "domain_group": "data_format",
+    "role_families": [
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "json schema"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "JSON"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0132",
+    "canonical_name": "xml",
+    "display_name": "XML",
+    "skill_type": "technical",
+    "domain_group": "data_format",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "qa_testing"
+    ],
+    "aliases": [],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "XML"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0133",
+    "canonical_name": "rabbitmq",
+    "display_name": "RabbitMQ",
+    "skill_type": "tool",
+    "domain_group": "messaging",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "message queue"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0134",
+    "canonical_name": "celery",
+    "display_name": "Celery",
+    "skill_type": "tool",
+    "domain_group": "messaging",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "task queue"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0135",
+    "canonical_name": "git",
+    "display_name": "Git",
+    "skill_type": "tool",
+    "domain_group": "version_control",
+    "role_families": [
+      "software_engineering",
+      "frontend_fullstack",
+      "data_science_ml",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing"
+    ],
+    "aliases": [
+      "version control"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Git"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short common word."
+  },
+  {
+    "skill_id": "SKL-0136",
+    "canonical_name": "github",
+    "display_name": "GitHub",
+    "skill_type": "tool",
+    "domain_group": "version_control",
+    "role_families": [
+      "software_engineering",
+      "frontend_fullstack",
+      "data_science_ml",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing"
+    ],
+    "aliases": [
+      "pull requests"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0137",
+    "canonical_name": "gitlab",
+    "display_name": "GitLab",
+    "skill_type": "tool",
+    "domain_group": "version_control",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0138",
+    "canonical_name": "react",
+    "display_name": "React",
+    "skill_type": "tool",
+    "domain_group": "frontend_framework",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "reactjs",
+      "react.js"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0139",
+    "canonical_name": "next.js",
+    "display_name": "Next.js",
+    "skill_type": "tool",
+    "domain_group": "frontend_framework",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "nextjs"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0140",
+    "canonical_name": "vue.js",
+    "display_name": "Vue.js",
+    "skill_type": "tool",
+    "domain_group": "frontend_framework",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "vue",
+      "vuejs"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Vue"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias vue."
+  },
+  {
+    "skill_id": "SKL-0141",
+    "canonical_name": "angular",
+    "display_name": "Angular",
+    "skill_type": "tool",
+    "domain_group": "frontend_framework",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "angularjs"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0142",
+    "canonical_name": "svelte",
+    "display_name": "Svelte",
+    "skill_type": "tool",
+    "domain_group": "frontend_framework",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "sveltekit"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0143",
+    "canonical_name": "html5",
+    "display_name": "HTML5",
+    "skill_type": "technical",
+    "domain_group": "web_markup",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "html"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias html."
+  },
+  {
+    "skill_id": "SKL-0144",
+    "canonical_name": "css3",
+    "display_name": "CSS3",
+    "skill_type": "technical",
+    "domain_group": "web_styling",
+    "role_families": [
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "css",
+      "scss",
+      "sass"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CSS"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias css."
+  },
+  {
+    "skill_id": "SKL-0145",
+    "canonical_name": "tailwind css",
+    "display_name": "Tailwind CSS",
+    "skill_type": "tool",
+    "domain_group": "web_styling",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "tailwindcss"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0146",
+    "canonical_name": "bootstrap",
+    "display_name": "Bootstrap",
+    "skill_type": "tool",
+    "domain_group": "web_styling",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "bootstrap css"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0147",
+    "canonical_name": "redux",
+    "display_name": "Redux",
+    "skill_type": "tool",
+    "domain_group": "state_management",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "redux toolkit",
+      "rtk"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0148",
+    "canonical_name": "webpack",
+    "display_name": "Webpack",
+    "skill_type": "tool",
+    "domain_group": "build_tool",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0149",
+    "canonical_name": "vite",
+    "display_name": "Vite",
+    "skill_type": "tool",
+    "domain_group": "build_tool",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "vite.js"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Vite"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short common prefix."
+  },
+  {
+    "skill_id": "SKL-0150",
+    "canonical_name": "figma",
+    "display_name": "Figma",
+    "skill_type": "tool",
+    "domain_group": "design_tool",
+    "role_families": [
+      "frontend_fullstack",
+      "product_business"
+    ],
+    "aliases": [
+      "wireframing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0151",
+    "canonical_name": "web accessibility",
+    "display_name": "Web Accessibility",
+    "skill_type": "domain",
+    "domain_group": "frontend",
+    "role_families": [
+      "frontend_fullstack",
+      "qa_testing"
+    ],
+    "aliases": [
+      "wcag",
+      "a11y",
+      "aria"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0152",
+    "canonical_name": "responsive design",
+    "display_name": "Responsive Design",
+    "skill_type": "domain",
+    "domain_group": "frontend",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "mobile-first design"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0153",
+    "canonical_name": "core web vitals",
+    "display_name": "Core Web Vitals",
+    "skill_type": "domain",
+    "domain_group": "frontend",
+    "role_families": [
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "web performance",
+      "lighthouse"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0154",
+    "canonical_name": "ui/ux design",
+    "display_name": "UI/UX Design",
+    "skill_type": "domain",
+    "domain_group": "design",
+    "role_families": [
+      "frontend_fullstack",
+      "product_business"
+    ],
+    "aliases": [
+      "ui",
+      "ux",
+      "user experience"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "UI",
+      "UX"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short aliases ui and ux."
+  },
+  {
+    "skill_id": "SKL-0155",
+    "canonical_name": "aws",
+    "display_name": "AWS",
+    "skill_type": "tool",
+    "domain_group": "cloud_platform",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "data_engineering",
+      "data_science_ml",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "amazon web services",
+      "eks",
+      "s3",
+      "ec2",
+      "rds"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "AWS"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0156",
+    "canonical_name": "microsoft azure",
+    "display_name": "Microsoft Azure",
+    "skill_type": "tool",
+    "domain_group": "cloud_platform",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "data_engineering",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "azure",
+      "aks"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0157",
+    "canonical_name": "gcp",
+    "display_name": "Google Cloud Platform",
+    "skill_type": "tool",
+    "domain_group": "cloud_platform",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "google cloud",
+      "gke"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "GCP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0158",
+    "canonical_name": "docker",
+    "display_name": "Docker",
+    "skill_type": "tool",
+    "domain_group": "containerization",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "data_science_ml",
+      "data_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "dockerfile",
+      "docker compose",
+      "containers"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0159",
+    "canonical_name": "kubernetes",
+    "display_name": "Kubernetes",
+    "skill_type": "tool",
+    "domain_group": "containerization",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "data_engineering"
+    ],
+    "aliases": [
+      "k8s"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "K8s"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias k8s."
+  },
+  {
+    "skill_id": "SKL-0160",
+    "canonical_name": "helm",
+    "display_name": "Helm",
+    "skill_type": "tool",
+    "domain_group": "containerization",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [
+      "helm charts"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "Helm"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Common English noun."
+  },
+  {
+    "skill_id": "SKL-0161",
+    "canonical_name": "terraform",
+    "display_name": "Terraform",
+    "skill_type": "tool",
+    "domain_group": "iac",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "tfstate"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0162",
+    "canonical_name": "infrastructure as code",
+    "display_name": "Infrastructure as Code",
+    "skill_type": "domain",
+    "domain_group": "devops",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [
+      "iac"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "IaC"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias iac."
+  },
+  {
+    "skill_id": "SKL-0163",
+    "canonical_name": "ansible",
+    "display_name": "Ansible",
+    "skill_type": "tool",
+    "domain_group": "config_mgmt",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [
+      "ansible playbooks"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0164",
+    "canonical_name": "ci/cd",
+    "display_name": "CI/CD",
+    "skill_type": "domain",
+    "domain_group": "devops",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "qa_testing",
+      "data_engineering"
+    ],
+    "aliases": [
+      "ci",
+      "cd",
+      "continuous integration",
+      "continuous deployment"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CI",
+      "CD"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short aliases ci and cd."
+  },
+  {
+    "skill_id": "SKL-0165",
+    "canonical_name": "github actions",
+    "display_name": "GitHub Actions",
+    "skill_type": "tool",
+    "domain_group": "ci_cd",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "gh actions"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0166",
+    "canonical_name": "jenkins",
+    "display_name": "Jenkins",
+    "skill_type": "tool",
+    "domain_group": "ci_cd",
+    "role_families": [
+      "cloud_devops",
+      "qa_testing"
+    ],
+    "aliases": [
+      "jenkinsfile"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0167",
+    "canonical_name": "gitlab ci",
+    "display_name": "GitLab CI",
+    "skill_type": "tool",
+    "domain_group": "ci_cd",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering"
+    ],
+    "aliases": [
+      "gitlab ci/cd"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0168",
+    "canonical_name": "linux",
+    "display_name": "Linux",
+    "skill_type": "technical",
+    "domain_group": "operating_system",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering",
+      "cybersecurity",
+      "data_engineering"
+    ],
+    "aliases": [
+      "ubuntu",
+      "debian",
+      "centos"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0169",
+    "canonical_name": "nginx",
+    "display_name": "Nginx",
+    "skill_type": "tool",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering"
+    ],
+    "aliases": [
+      "reverse proxy"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0170",
+    "canonical_name": "prometheus",
+    "display_name": "Prometheus",
+    "skill_type": "tool",
+    "domain_group": "observability",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0171",
+    "canonical_name": "grafana",
+    "display_name": "Grafana",
+    "skill_type": "tool",
+    "domain_group": "observability",
+    "role_families": [
+      "cloud_devops",
+      "data_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0172",
+    "canonical_name": "opentelemetry",
+    "display_name": "OpenTelemetry",
+    "skill_type": "tool",
+    "domain_group": "observability",
+    "role_families": [
+      "cloud_devops",
+      "software_engineering"
+    ],
+    "aliases": [
+      "otel"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0173",
+    "canonical_name": "datadog",
+    "display_name": "Datadog",
+    "skill_type": "tool",
+    "domain_group": "observability",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0174",
+    "canonical_name": "site reliability engineering",
+    "display_name": "Site Reliability Engineering",
+    "skill_type": "domain",
+    "domain_group": "devops",
+    "role_families": [
+      "cloud_devops"
+    ],
+    "aliases": [
+      "sre",
+      "slo",
+      "sli"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SRE"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0175",
+    "canonical_name": "incident management",
+    "display_name": "Incident Management",
+    "skill_type": "domain",
+    "domain_group": "devops",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "on-call",
+      "postmortem"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0176",
+    "canonical_name": "vpc",
+    "display_name": "VPC",
+    "skill_type": "technical",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "virtual private cloud"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "VPC"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0177",
+    "canonical_name": "dns",
+    "display_name": "DNS",
+    "skill_type": "technical",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "domain name system"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "DNS"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0178",
+    "canonical_name": "cdn",
+    "display_name": "CDN",
+    "skill_type": "technical",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "content delivery network",
+      "cloudflare"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CDN"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0179",
+    "canonical_name": "tcp/ip",
+    "display_name": "TCP/IP",
+    "skill_type": "technical",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "tcp",
+      "udp",
+      "networking"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "TCP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0180",
+    "canonical_name": "tls/ssl",
+    "display_name": "TLS/SSL",
+    "skill_type": "technical",
+    "domain_group": "security",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "tls",
+      "ssl",
+      "https certificates"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "TLS",
+      "SSL"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronyms."
+  },
+  {
+    "skill_id": "SKL-0181",
+    "canonical_name": "ssh",
+    "display_name": "SSH",
+    "skill_type": "technical",
+    "domain_group": "networking",
+    "role_families": [
+      "cloud_devops",
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "secure shell"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SSH"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0182",
+    "canonical_name": "pytest",
+    "display_name": "pytest",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "pytest-cov"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0183",
+    "canonical_name": "junit",
+    "display_name": "JUnit",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0184",
+    "canonical_name": "jest",
+    "display_name": "Jest",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "frontend_fullstack"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0185",
+    "canonical_name": "selenium",
+    "display_name": "Selenium",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "selenium webdriver"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0186",
+    "canonical_name": "cypress",
+    "display_name": "Cypress",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "frontend_fullstack"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0187",
+    "canonical_name": "playwright",
+    "display_name": "Playwright",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "frontend_fullstack"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0188",
+    "canonical_name": "postman",
+    "display_name": "Postman",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [
+      "newman"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0189",
+    "canonical_name": "jmeter",
+    "display_name": "Apache JMeter",
+    "skill_type": "tool",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "apache jmeter",
+      "load testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0190",
+    "canonical_name": "unit testing",
+    "display_name": "Unit Testing",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "integration testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0191",
+    "canonical_name": "automated testing",
+    "display_name": "Automated Testing",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [
+      "test automation",
+      "e2e testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0192",
+    "canonical_name": "manual testing",
+    "display_name": "Manual Testing",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "exploratory testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0193",
+    "canonical_name": "regression testing",
+    "display_name": "Regression Testing",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "smoke testing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0194",
+    "canonical_name": "api testing",
+    "display_name": "API Testing",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0195",
+    "canonical_name": "test planning",
+    "display_name": "Test Planning",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "test cases",
+      "bug tracking"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0196",
+    "canonical_name": "test-driven development",
+    "display_name": "Test-Driven Development",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [
+      "tdd"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "TDD"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0197",
+    "canonical_name": "behavior-driven development",
+    "display_name": "Behavior-Driven Development",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [
+      "bdd",
+      "cucumber"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "BDD"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0198",
+    "canonical_name": "quality assurance",
+    "display_name": "Quality Assurance",
+    "skill_type": "domain",
+    "domain_group": "testing",
+    "role_families": [
+      "qa_testing"
+    ],
+    "aliases": [
+      "qa"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "QA"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias qa."
+  },
+  {
+    "skill_id": "SKL-0199",
+    "canonical_name": "iam",
+    "display_name": "IAM",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "identity and access management",
+      "least privilege",
+      "rbac"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "IAM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0200",
+    "canonical_name": "soc operations",
+    "display_name": "SOC Operations",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity"
+    ],
+    "aliases": [
+      "soc",
+      "security operations center"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SOC"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0201",
+    "canonical_name": "siem",
+    "display_name": "SIEM",
+    "skill_type": "tool",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity"
+    ],
+    "aliases": [
+      "splunk",
+      "qradar"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SIEM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0202",
+    "canonical_name": "owasp top 10",
+    "display_name": "OWASP Top 10",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "software_engineering",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "owasp"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0203",
+    "canonical_name": "penetration testing",
+    "display_name": "Penetration Testing",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity"
+    ],
+    "aliases": [
+      "pentesting",
+      "ethical hacking"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0204",
+    "canonical_name": "vulnerability management",
+    "display_name": "Vulnerability Management",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "vulnerability scanning",
+      "cve"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0205",
+    "canonical_name": "threat modeling",
+    "display_name": "Threat Modeling",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "threat detection"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0206",
+    "canonical_name": "cryptography",
+    "display_name": "Cryptography",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "encryption",
+      "hashing"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0207",
+    "canonical_name": "network security",
+    "display_name": "Network Security",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "firewalls",
+      "ids/ips",
+      "zero trust"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0208",
+    "canonical_name": "xss prevention",
+    "display_name": "Cross-Site Scripting Prevention",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "frontend_fullstack",
+      "software_engineering"
+    ],
+    "aliases": [
+      "xss"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "XSS"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0209",
+    "canonical_name": "sql injection prevention",
+    "display_name": "SQL Injection Prevention",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "software_engineering"
+    ],
+    "aliases": [
+      "sqli"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SQLi"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0210",
+    "canonical_name": "data privacy",
+    "display_name": "Data Privacy",
+    "skill_type": "domain",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "data_science_ml",
+      "product_business"
+    ],
+    "aliases": [
+      "pii redaction",
+      "gdpr",
+      "anonymization"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0211",
+    "canonical_name": "wireshark",
+    "display_name": "Wireshark",
+    "skill_type": "tool",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "packet analysis"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0212",
+    "canonical_name": "burp suite",
+    "display_name": "Burp Suite",
+    "skill_type": "tool",
+    "domain_group": "security",
+    "role_families": [
+      "cybersecurity"
+    ],
+    "aliases": [
+      "burpsuite"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0213",
+    "canonical_name": "product management",
+    "display_name": "Product Management",
+    "skill_type": "domain",
+    "domain_group": "product",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "pm",
+      "product roadmap"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "PM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short alias pm."
+  },
+  {
+    "skill_id": "SKL-0214",
+    "canonical_name": "requirements gathering",
+    "display_name": "Requirements Gathering",
+    "skill_type": "domain",
+    "domain_group": "product",
+    "role_families": [
+      "product_business",
+      "qa_testing",
+      "software_engineering"
+    ],
+    "aliases": [
+      "user stories",
+      "acceptance criteria"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0215",
+    "canonical_name": "jira",
+    "display_name": "Jira",
+    "skill_type": "tool",
+    "domain_group": "project_mgmt",
+    "role_families": [
+      "product_business",
+      "qa_testing",
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "confluence"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0216",
+    "canonical_name": "agile",
+    "display_name": "Agile",
+    "skill_type": "domain",
+    "domain_group": "methodology",
+    "role_families": [
+      "product_business",
+      "software_engineering",
+      "frontend_fullstack",
+      "qa_testing",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "agile methodology"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0217",
+    "canonical_name": "scrum",
+    "display_name": "Scrum",
+    "skill_type": "domain",
+    "domain_group": "methodology",
+    "role_families": [
+      "product_business",
+      "software_engineering",
+      "qa_testing"
+    ],
+    "aliases": [
+      "kanban",
+      "sprint planning"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0218",
+    "canonical_name": "kpi reporting",
+    "display_name": "KPI Reporting",
+    "skill_type": "domain",
+    "domain_group": "business_metrics",
+    "role_families": [
+      "product_business",
+      "data_engineering",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "kpi",
+      "kpis"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "KPI"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0219",
+    "canonical_name": "okr tracking",
+    "display_name": "OKR Tracking",
+    "skill_type": "domain",
+    "domain_group": "business_metrics",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "okr",
+      "okrs"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "OKR"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0220",
+    "canonical_name": "roi analysis",
+    "display_name": "ROI Analysis",
+    "skill_type": "domain",
+    "domain_group": "business_metrics",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "roi",
+      "return on investment"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ROI"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0221",
+    "canonical_name": "sla management",
+    "display_name": "SLA Management",
+    "skill_type": "domain",
+    "domain_group": "operations",
+    "role_families": [
+      "product_business",
+      "cloud_devops",
+      "qa_testing"
+    ],
+    "aliases": [
+      "sla",
+      "slas"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SLA"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0222",
+    "canonical_name": "seo",
+    "display_name": "SEO",
+    "skill_type": "domain",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "search engine optimization"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SEO"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0223",
+    "canonical_name": "content marketing",
+    "display_name": "Content Marketing",
+    "skill_type": "domain",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "copywriting",
+      "editorial calendar"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0224",
+    "canonical_name": "social media marketing",
+    "display_name": "Social Media Marketing",
+    "skill_type": "domain",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "paid social",
+      "paid advertising"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0225",
+    "canonical_name": "email marketing",
+    "display_name": "Email Marketing",
+    "skill_type": "domain",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "email funnels",
+      "drip campaigns"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0226",
+    "canonical_name": "google analytics",
+    "display_name": "Google Analytics",
+    "skill_type": "tool",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business",
+      "frontend_fullstack"
+    ],
+    "aliases": [
+      "ga4"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0227",
+    "canonical_name": "brand strategy",
+    "display_name": "Brand Strategy",
+    "skill_type": "domain",
+    "domain_group": "marketing",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "campaign management"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0228",
+    "canonical_name": "crm",
+    "display_name": "CRM",
+    "skill_type": "tool",
+    "domain_group": "business_tools",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "salesforce",
+      "hubspot"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CRM"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0229",
+    "canonical_name": "erp",
+    "display_name": "ERP",
+    "skill_type": "tool",
+    "domain_group": "business_tools",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [
+      "sap erp"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "ERP"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0230",
+    "canonical_name": "canva",
+    "display_name": "Canva",
+    "skill_type": "tool",
+    "domain_group": "design_tool",
+    "role_families": [
+      "product_business"
+    ],
+    "aliases": [],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0231",
+    "canonical_name": "cli tooling",
+    "display_name": "CLI Tooling",
+    "skill_type": "technical",
+    "domain_group": "tooling",
+    "role_families": [
+      "software_engineering",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "cli",
+      "command line"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "CLI"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0232",
+    "canonical_name": "sdk development",
+    "display_name": "SDK Development",
+    "skill_type": "domain",
+    "domain_group": "software_fundamentals",
+    "role_families": [
+      "software_engineering"
+    ],
+    "aliases": [
+      "sdk"
+    ],
+    "exact_match_only": true,
+    "case_sensitive_aliases": [
+      "SDK"
+    ],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": "Short acronym."
+  },
+  {
+    "skill_id": "SKL-0233",
+    "canonical_name": "communication",
+    "display_name": "Communication",
+    "skill_type": "soft",
+    "domain_group": "interpersonal",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "written communication",
+      "verbal communication"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0234",
+    "canonical_name": "stakeholder management",
+    "display_name": "Stakeholder Management",
+    "skill_type": "soft",
+    "domain_group": "leadership",
+    "role_families": [
+      "product_business",
+      "data_engineering",
+      "data_science_ml",
+      "cloud_devops"
+    ],
+    "aliases": [
+      "cross-functional collaboration"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0235",
+    "canonical_name": "problem solving",
+    "display_name": "Problem Solving",
+    "skill_type": "soft",
+    "domain_group": "analytical",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "critical thinking",
+      "analytical thinking"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0236",
+    "canonical_name": "teamwork",
+    "display_name": "Teamwork",
+    "skill_type": "soft",
+    "domain_group": "interpersonal",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "collaboration",
+      "team collaboration"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0237",
+    "canonical_name": "leadership",
+    "display_name": "Leadership",
+    "skill_type": "soft",
+    "domain_group": "leadership",
+    "role_families": [
+      "product_business",
+      "software_engineering",
+      "cloud_devops",
+      "data_science_ml"
+    ],
+    "aliases": [
+      "mentoring",
+      "people management"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0238",
+    "canonical_name": "presentation skills",
+    "display_name": "Presentation Skills",
+    "skill_type": "soft",
+    "domain_group": "communication",
+    "role_families": [
+      "product_business",
+      "data_science_ml",
+      "data_engineering"
+    ],
+    "aliases": [
+      "storytelling with data",
+      "public speaking"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0239",
+    "canonical_name": "time management",
+    "display_name": "Time Management",
+    "skill_type": "soft",
+    "domain_group": "work_style",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "prioritization"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0240",
+    "canonical_name": "technical documentation",
+    "display_name": "Technical Documentation",
+    "skill_type": "soft",
+    "domain_group": "communication",
+    "role_families": [
+      "software_engineering",
+      "data_engineering",
+      "data_science_ml",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity"
+    ],
+    "aliases": [
+      "documentation",
+      "data dictionaries"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0241",
+    "canonical_name": "attention to detail",
+    "display_name": "Attention to Detail",
+    "skill_type": "soft",
+    "domain_group": "work_style",
+    "role_families": [
+      "qa_testing",
+      "data_engineering",
+      "data_science_ml",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "detail-oriented"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  },
+  {
+    "skill_id": "SKL-0242",
+    "canonical_name": "adaptability",
+    "display_name": "Adaptability",
+    "skill_type": "soft",
+    "domain_group": "work_style",
+    "role_families": [
+      "data_science_ml",
+      "software_engineering",
+      "frontend_fullstack",
+      "data_engineering",
+      "cloud_devops",
+      "qa_testing",
+      "cybersecurity",
+      "product_business"
+    ],
+    "aliases": [
+      "fast learner"
+    ],
+    "exact_match_only": false,
+    "case_sensitive_aliases": [],
+    "reference_framework": "ESCO/O*NET-style (manually curated locally; not an official import)",
+    "reference_uri": null,
+    "notes": ""
+  }
+]

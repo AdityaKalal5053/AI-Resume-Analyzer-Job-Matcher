@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Machine Learning Engineer (Mid-Level)
+Company: Fictional AI Labs
+Experience Required: 3+ years
+
+ABOUT THE ROLE
+We are looking for a Machine Learning Engineer to build explainable NLP pipelines, predictive models, and reproducible evaluation workflows for internal decision-support tools.
+
+REQUIRED SKILLS
+- 3+ years of professional experience in Python for machine learning and data science.
+- Strong hands-on experience with scikit-learn, pandas, NumPy, and SQL (PostgreSQL preferred).
+- Experience developing NLP pipelines or semantic search systems using Sentence Transformers, Hugging Face Transformers, or spaCy.
+- Familiarity with model evaluation, cross-validation, feature engineering, and experiment tracking (MLflow).
+- Experience packaging services or reproducible environments with Docker and Git.
+
+PREFERRED SKILLS
+- PyTorch for deep learning prototyping.
+- Experience building interactive demos with Streamlit or Plotly.
+- Knowledge of A/B testing and hypothesis testing.
+
+EDUCATION
+Bachelor's or Master's degree in Computer Science, Data Science, Statistics, or related quantitative field.

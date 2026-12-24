@@ -1,0 +1,27 @@
+{
+  "taxonomy_version": "1.0.0",
+  "status": "Phase 1A manually curated baseline",
+  "external_import": false,
+  "external_license_claimed": null,
+  "curation_note": "Inspired by ESCO/O*NET canonical skill + alias organization, authored manually for local project use. All reference_uri values are null until officially verified in a future phase.",
+  "total_skills": 242,
+  "total_aliases": 317,
+  "exact_match_only_count": 76,
+  "verified_external_uris": 0,
+  "counts_by_skill_type": {
+    "domain": 79,
+    "soft": 10,
+    "technical": 40,
+    "tool": 113
+  },
+  "role_families_covered": [
+    "cloud_devops",
+    "cybersecurity",
+    "data_engineering",
+    "data_science_ml",
+    "frontend_fullstack",
+    "product_business",
+    "qa_testing",
+    "software_engineering"
+  ]
+}

@@ -1,0 +1,25 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Junior Python Backend Developer
+
+SUMMARY
+Backend-focused software developer with 1 year of professional experience designing REST APIs, relational schemas, and automated unit test suites in Python. Interested in maintainable service architecture and reliable deployment practices.
+
+TECHNICAL SKILLS
+Python, FastAPI, Django, Flask, REST API, SQL, PostgreSQL, Redis, Docker, Git, GitHub Actions, pytest, Pydantic, SQLAlchemy, Linux, JSON, Unit Testing, Postman
+
+EXPERIENCE
+Junior Backend Developer | Demo Software Studio | Aug 2024 - Present
+- Implemented 12 FastAPI REST endpoints validated with Pydantic schemas for inventory and order tracking workflows.
+- Optimized slow PostgreSQL queries by adding composite indexes and reviewing execution plans, lowering median API latency from 420ms to 165ms.
+- Wrote 85+ pytest unit and integration tests executed on every pull request through GitHub Actions CI.
+- Containerized local development services with Docker Compose including API, PostgreSQL, and Redis cache.
+
+Software Engineering Intern | Mock Web Solutions | Jan 2024 - Jun 2024
+- Maintained legacy Django views and migrated configuration secrets out of source code into environment variables.
+- Documented OpenAPI endpoints and resolved customer-reported JSON serialization bugs.
+
+EDUCATION
+Bachelor of Technology in Computer Engineering | Fictional Engineering College | 2024
+
+PROJECTS
+- Task Queue Service: Built a lightweight task scheduling REST API using FastAPI, Redis, and structured logging.

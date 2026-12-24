@@ -1,0 +1,22 @@
+[SYNTHETIC DEMO JOB DESCRIPTION - NOT A REAL POSTING]
+Job Title: Data Analyst (SQL & BI)
+Company: Fictional Insights Corp
+Experience Required: 2+ years
+
+ABOUT THE ROLE
+Help business stakeholders make informed decisions by building reliable SQL reporting pipelines, interactive dashboards, and clear analytical summaries.
+
+REQUIRED SKILLS
+- 2+ years of experience in data analysis, reporting, or business intelligence.
+- Advanced SQL skills (CTEs, window functions, PostgreSQL or MySQL).
+- Proficiency with BI visualization tools such as Power BI (including DAX) or Tableau.
+- Strong experience in Microsoft Excel and data cleaning / ETL workflows.
+- Clear communication and stakeholder management skills for presenting KPI findings.
+
+PREFERRED SKILLS
+- Working knowledge of Python and pandas for automating repetitive analyses.
+- Statistical analysis fundamentals and familiarity with Google Sheets.
+- Experience documenting data dictionaries and KPI definitions.
+
+EDUCATION
+Bachelor's degree in Statistics, Economics, Mathematics, Computer Science, or related field.

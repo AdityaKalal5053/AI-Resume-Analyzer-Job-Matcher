@@ -1,0 +1,27 @@
+[SYNTHETIC DEMO RESUME - NOT A REAL PERSON]
+Role Focus: Data Scientist (Mid-Level)
+
+SUMMARY
+Analytical Data Scientist with 3.5 years of experience building supervised machine learning models, NLP pipelines, and decision-support dashboards. Experienced in translating messy operational datasets into reproducible Python workflows and measurable business outcomes.
+
+TECHNICAL SKILLS
+Python, SQL, PostgreSQL, scikit-learn, PyTorch, pandas, NumPy, SciPy, NLP, spaCy, Sentence Transformers, Hugging Face Transformers, MLflow, Docker, Git, Matplotlib, Plotly, Streamlit, Hypothesis Testing, Feature Engineering, A/B Testing
+
+EXPERIENCE
+Data Scientist | Fictional Analytics Corp | Jun 2023 - Present
+- Built a customer churn classification pipeline using scikit-learn (Logistic Regression and Gradient Boosting), improving recall on at-risk cohorts by 14% in offline cross-validation.
+- Developed semantic document similarity prototypes with Sentence Transformers (all-MiniLM-L6-v2) and cosine similarity to support internal ticket routing.
+- Reduced manual weekly reporting time by 6 hours by deploying a local Streamlit and Plotly KPI dashboard backed by PostgreSQL views.
+- Tracked experiments, hyperparameters, and model artifacts with MLflow and Dockerized inference scripts.
+
+Junior Data Scientist | Sample Retail Labs | Jan 2022 - May 2023
+- Engineered SQL and pandas feature pipelines across 2M+ transactional records with automated data quality checks.
+- Performed A/B test power calculations and statistical significance evaluations for promotional campaigns.
+- Collaborated with product managers and software engineers to document model limitations and monitoring thresholds.
+
+EDUCATION
+Master of Science in Data Science | Sample State University | 2021
+Bachelor of Science in Computer Science | Sample Institute of Technology | 2019
+
+PROJECTS
+- Policy Document Search Engine: Implemented TF-IDF and dense embedding hybrid retrieval evaluated with NDCG@5 on internal test queries.
