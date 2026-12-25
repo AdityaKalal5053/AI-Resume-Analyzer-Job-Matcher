@@ -200,3 +200,34 @@ def test_private_bm2_output_paths_are_gitignored() -> None:
     assert res.returncode == 0, res.stderr
     ignored = {line.strip().replace("\\", "/") for line in res.stdout.splitlines() if line.strip()}
     assert set(targets) == ignored
+
+
+def test_load_local_records_preserves_unicode_line_separators(tmp_path: Path) -> None:
+    sampler = _import_sampler()
+    jsonl_path = tmp_path / "unicode_sep.jsonl"
+    rec_2028 = {
+        "id": "u1",
+        "Position": "Backend Engineer",
+        "CV": "Built Python APIs\u2028with FastAPI and PostgreSQL.",
+    }
+    rec_2029 = {
+        "id": "u2",
+        "Position": "ML Engineer",
+        "CV": "Trained NLP pipelines\u2029using scikit-learn and Docker.",
+    }
+    with jsonl_path.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(json.dumps(rec_2028, ensure_ascii=False) + "\n")
+        f.write("\n")
+        f.write(json.dumps(rec_2029, ensure_ascii=False) + "\n")
+
+    loaded = sampler.load_local_records(
+        jsonl_path,
+        text_field="CV",
+        title_field="Position",
+        id_field="id",
+    )
+    assert len(loaded) == 2
+    assert "\u2028" in loaded[0]["text"]
+    assert "\u2029" in loaded[1]["text"]
+    assert loaded[0]["source_row_id"] == "u1"
+    assert loaded[1]["source_row_id"] == "u2"

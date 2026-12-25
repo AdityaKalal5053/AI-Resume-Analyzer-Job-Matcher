@@ -146,11 +146,8 @@ def load_local_records(
     suffix = input_path.suffix.lower()
     raw_rows: list[Mapping[str, Any]]
     if suffix == ".jsonl":
-        raw_rows = [
-            json.loads(line)
-            for line in input_path.read_text(encoding="utf-8").splitlines()
-            if line.strip()
-        ]
+        with input_path.open("r", encoding="utf-8", newline="\n") as f:
+            raw_rows = [json.loads(line) for line in f if line.strip()]
     elif suffix == ".csv":
         with input_path.open("r", encoding="utf-8", newline="") as f:
             raw_rows = list(csv.DictReader(f))
