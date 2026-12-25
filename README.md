@@ -18,9 +18,9 @@ A local-first, explainable, human-in-the-loop AI/ML application that parses resu
 | Phase 3D | Local CPU `all-MiniLM-L6-v2` embeddings (`87.34 MB` at `D:\hf_cache`), tokenizer-aware chunking (`<= 250/256` tokens), SHA-256 LRU cache | **Complete** |
 | Phase 4 | Hybrid matching (`40/30/15/15`), tiered exact/semantic (`>= 0.72`) skill gap, evidence pairs, heuristic ATS-readiness checklist | **Complete** |
 | Phase 5 | Optional Gemini GenAI explanations (disabled by default, consent-gated, PII-sanitized) + deterministic local fallback | **Complete (offline mocked tests only)** |
-| Phase 6 | Multi-page Streamlit UI, 5 Plotly charts, JSON / formula-safe CSV / ReportLab PDF exports, headless `AppTest` verification | **Complete (live screenshot pending)** |
+| Phase 6 | Multi-page Streamlit UI, 5 Plotly charts, JSON / formula-safe CSV / ReportLab PDF exports, headless `AppTest` & live local screenshot verification (`reports/app_*.png`) | **Complete** |
 | Phase 7 | Documentation & `.gitignore` safety audit (`ARCHITECTURE.md`, `PRIVACY_AND_LIMITATIONS.md`, `README.md`, `DATASET_CARD.md`, `.gitignore`) | **Complete** |
-| Phase 8 | GitHub publication, live Streamlit verification & screenshots, locked `test.csv` evaluation, `E1` promotion (audited 30–50 pair benchmark, weight ablation & final PDF report pending) | **In progress** |
+| Phase 8 | GitHub publication, live Streamlit verification & screenshots, locked `test.csv` evaluation, `E1` promotion, public synthetic package, 16-page PDF report, slim `deploy-cloud` branch (audited 30–50 pair benchmark & weight ablation pending) | **In progress** |
 
 ## Features Implemented
 
@@ -121,4 +121,7 @@ D:\conda_envs\resume-matcher\python.exe -m ruff check src tests app.py
 - [ARCHITECTURE.md](ARCHITECTURE.md) — System architecture, data flow diagram, and module map.
 - [DATASET_CARD.md](DATASET_CARD.md) — Dataset provenance, splits, PII redaction stats, and limitations.
 - [PRIVACY_AND_LIMITATIONS.md](PRIVACY_AND_LIMITATIONS.md) — Privacy controls, responsible-use rules, limitations, and GitHub safety checklist.
+- [data/public_synthetic/README.md](data/public_synthetic/README.md) — Safe PII-free tabular synthetic package (`8` resumes with `SYN-RES-08` redacted only, `5` JDs, `40` rubric-graded pairs).
+- [reports/AI_Resume_Analyzer_Final_Report.pdf](reports/AI_Resume_Analyzer_Final_Report.pdf) — 16-page project report with verified metrics and genuine `reports/app_*.png` screenshots.
+- `deploy-cloud` branch — Slim 15-package Streamlit Community Cloud deployment (lexical/skill-only mode; `main` preserves the full local stack with CPU PyTorch, MiniLM, `E1`, and optional Gemini support).
 - [data/benchmark/ANNOTATION_RUBRIC.md](data/benchmark/ANNOTATION_RUBRIC.md) — Relevance grading rubric (`0–3`) for future audited evaluation.

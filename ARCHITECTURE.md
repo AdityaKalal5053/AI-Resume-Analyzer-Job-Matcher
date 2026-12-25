@@ -1,6 +1,6 @@
 # System Architecture — AI Resume Analyzer & Job Matcher
 
-This document describes the implemented Phase 0–6 architecture of **AI Resume Analyzer & Job Matcher**. All modules are designed for **local-first, in-memory, explainable, human-in-the-loop** decision support.
+This document describes the implemented Phases 0–8 architecture of **AI Resume Analyzer & Job Matcher**. All modules are designed for **in-memory, explainable, human-in-the-loop** decision support (local-first when self-hosted on `main`; slim hosted lexical/skill-only mode on `deploy-cloud`).
 
 ## 1. High-Level Data Flow
 
@@ -12,7 +12,7 @@ flowchart TD
     D -->|"skills, experience, education"| E["Phase 4: Hybrid Matching & ATS Engine"]
     C -->|"JobSpec (required / preferred / min exp)"| E
     F["Phase 3D: Local MiniLM Encoder (optional, CPU)"] --> E
-    G["Phase 3B/3C: RoleClassifier (optional, auxiliary)"] --> E
+    G["Phase 3B/3C: RoleClassifier E1 (optional, auxiliary)"] --> E
     E -->|"MatchResult + ATSReport + SkillGapDetail"| H["Phase 5: Explanation Layer"]
     H -->|"Default: Deterministic Local Fallback"| I["Phase 6: Streamlit UI & Plotly Charts"]
     H -->|"Opt-in + Consent + Key: Gemini (redacted)"| I
@@ -29,7 +29,7 @@ flowchart TD
 | `src/resume_matcher/security/` | `validation.py` (extension, size, ZIP-safety, filename hygiene) and `pii.py` (idempotent PII detection/redaction, `sanitize_for_external_llm`) |
 | `src/resume_matcher/parsers/` | `loaders.py` (`PyMuPDF`, `python-docx`, TXT), `cleaning.py` (normalization), `sections.py` (deterministic heading segmentation), `pipeline.py` (`parse_resume_bytes` / `parse_resume_file`) |
 | `src/resume_matcher/nlp/` | `taxonomy.py` (242 canonical skills, 317 aliases), `skills.py` (punctuation-aware, case-sensitive longest-phrase extraction + `spacy.blank("en")` + optional conservative RapidFuzz), `experience.py` (date-range interval merging), `education.py` (ambiguity-guarded degree extraction), `profile.py` (`enrich_parsed_resume`, `build_enriched_profile`, `parse_job_description`) |
-| `src/resume_matcher/ml/` | `classifier.py` (`RoleClassifier` joblib wrapper + auxiliary disclaimer) and `train.py` (leakage-safe `StratifiedGroupKFold` CV, sklearn `Pipeline` baselines, Macro/Weighted F1, Top-3 accuracy, low-support flags) |
+| `src/resume_matcher/ml/` | `classifier.py` (`RoleClassifier` joblib wrapper + auxiliary disclaimer; active default `models/role_classifier_e1.joblib`, baseline `B0` preserved) and `train.py` (leakage-safe `StratifiedGroupKFold` CV, sklearn `Pipeline` baselines, Macro/Weighted F1, Top-3 accuracy, low-support flags) |
 | `src/resume_matcher/embeddings/` | `chunking.py` (tokenizer-aware word-aligned chunking + `120/24` word fallback) and `encoder.py` (lazy CPU-only `all-MiniLM-L6-v2` wrapper, batched encoding, L2 normalization, word-count-weighted pooling, SHA-256-only in-memory LRU cache) |
 | `src/resume_matcher/matching/` | `skill_gap.py` (tiered exact + semantic `>= 0.72` matching with category & section provenance), `scoring.py` (weight validation/renormalization, pair-local TF-IDF lexical similarity, experience relevance, evidence pairs, notes), `engine.py` (`match_resume_to_job`, `rank_resumes`) |
 | `src/resume_matcher/ats/` | `checker.py` (transparent 5-category heuristic ATS-readiness checklist, JD-aligned and standalone modes, `ATS_DISCLAIMER`) |
@@ -43,10 +43,14 @@ flowchart TD
 - `scripts/prepare_dataset.py` — Reproducible Phase 1B cleaning, PII redaction, and group-aware stratified splitting (`opensporks/resumes`).
 - `scripts/train_role_classifier.py` — Phase 3C CLI for baseline training and optional `--eval-test`.
 - `scripts/run_phase3c_experiments.py` — Isolated `train.csv`-only 5-fold `StratifiedGroupKFold` ablation script (writes `models/experiments/phase3c_option2_cv_results.json`).
+- `scripts/build_public_synthetic_dataset.py` — Deterministic builder for the PII-free 40-pair tabular package in `data/public_synthetic/` (reads `data/samples/` only).
+- `scripts/build_final_report_pdf.py` — Reproducible ReportLab generator for `reports/AI_Resume_Analyzer_Final_Report.pdf`.
 - `data/taxonomy/` — Manually curated local skill taxonomy JSON & metadata.
 - `data/samples/` — 8 synthetic resumes & 5 synthetic JDs (explicitly labeled synthetic demo data).
+- `data/public_synthetic/` — PII-free tabular internship package (`8` resumes with `SYN-RES-08` redacted only, `5` JDs, `40` rubric-graded pairs in CSV/JSONL).
 - `data/benchmark/` — Relevance annotation rubric (`0–3`), JSON schema, and 4 synthetic template rows.
 - `data/raw/` & `data/processed/*.csv` — Local-only datasets (excluded from Git via `.gitignore`; `prep_summary.json` holds aggregate metadata only).
+- `deploy-cloud` branch — Slim 15-package Streamlit Community Cloud deployment branch (`torch`, `transformers`, `sentence-transformers`, `huggingface-hub`, `tokenizers`, `matplotlib`, and `google-genai` excluded; `main` retains the full local stack).
 
 ## 4. Key Architectural Invariants
 

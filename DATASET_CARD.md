@@ -80,4 +80,4 @@ This document records provenance, licensing, schema, cleaning/deduplication rule
 ## 9. Known Limitations
 - **Scraped upstream provenance:** `opensporks/resumes` originates from `livecareer.com` sample resumes (CC0-1.0 on HF/Kaggle). Its text formatting and template placeholders (`Company Name`, `City, State`) differ from real applicant PDFs; classifier metrics on this dataset reflect performance on this benchmark corpus, not arbitrary real-world hiring pipelines.
 - **Class imbalance:** `AGRICULTURE` (`63`), `AUTOMOBILE` (`36`), and `BPO` (`22`) have substantially fewer examples than the remaining `21` categories (`96–120` rows).
-- **No audited real-world resume–JD relevance pairs yet:** `resume_jd_benchmark_template.jsonl` holds `4` synthetic schema examples only. A manually audited `30–50` pair benchmark (grades `0–3`) is still required for Phase 7 matching/ablation evaluation.
+- **No audited real-world resume–JD relevance pairs yet:** `resume_jd_benchmark_template.jsonl` holds `4` synthetic schema examples only. A manually audited `30–50` pair benchmark (grades `0–3`) is still required for a future matching/ablation evaluation.

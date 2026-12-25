@@ -27,6 +27,7 @@ from resume_matcher.ui.pages import (  # noqa: E402
     render_batch_page,
 )
 from resume_matcher.ui.services import (  # noqa: E402
+    DEFAULT_ROLE_MODEL_PATH,
     has_local_minilm_cache,
     try_load_local_encoder,
     try_load_role_classifier,
@@ -69,8 +70,15 @@ def main() -> None:
         st.session_state["widget_nonce"] = 0
     widget_nonce = int(st.session_state["widget_nonce"])
 
+    st.markdown(
+        "<style>.block-container { padding-top: 2rem; }</style>",
+        unsafe_allow_html=True,
+    )
     st.title(APP_NAME)
-    st.caption(f"Version {APP_VERSION} — Local-first, explainable decision support")
+    st.caption(
+        f"Version {APP_VERSION} — Explainable, privacy-aware decision support "
+        "(runs locally when self-hosted; on hosted server when viewed via Streamlit Cloud)"
+    )
     st.info(HUMAN_IN_THE_LOOP_DISCLAIMER)
 
     with st.sidebar:
@@ -93,11 +101,20 @@ def main() -> None:
         if not local_minilm_ready:
             st.caption("Local MiniLM cache not found; using lexical/skill-only mode.")
 
+        role_model_ready = DEFAULT_ROLE_MODEL_PATH.exists()
         use_role_clf = st.checkbox(
             "Enable Auxiliary Role Classifier",
             value=False,
+            disabled=not role_model_ready,
             help="Loads local models/role_classifier_e1.joblib for auxiliary context only.",
         )
+        if not role_model_ready:
+            st.caption("Auxiliary role classifier artifact not found (models/role_classifier_e1.joblib).")
+        if not local_minilm_ready and not role_model_ready:
+            st.caption(
+                "Running in lightweight lexical/skill-only mode "
+                "(optional MiniLM and E1 models not loaded)."
+            )
 
         with st.expander("Match Weight Overrides"):
             w_sem = st.slider("Semantic", 0.0, 1.0, float(DEFAULT_MATCH_WEIGHTS["semantic"]), 0.05)

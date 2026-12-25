@@ -93,8 +93,8 @@ def create_component_breakdown_chart(match_result: MatchResult) -> go.Figure:
         title="Score (0–100)",
     )
     fig.update_yaxes(title="")
-    fig = _apply_base_layout(fig, "Component Score Breakdown", height=270)
-    fig.update_layout(margin={"l": 20, "r": 36, "t": 48, "b": 28})
+    fig = _apply_base_layout(fig, "Component Score Breakdown", height=310)
+    fig.update_layout(margin={"l": 20, "r": 36, "t": 48, "b": 42})
     return fig
 
 
@@ -111,17 +111,68 @@ def create_skill_gap_chart(skill_gap: SkillGapResult) -> go.Figure:
         len(skill_gap.missing_required),
     ]
 
+    def _labels(counts: list[int]) -> list[str]:
+        return [str(c) if c > 0 else "" for c in counts]
+
     fig = go.Figure(
         data=[
-            go.Bar(name="Matched (Exact)", y=display, x=exact_counts, orientation="h", marker_color=_TEAL),
-            go.Bar(name="Matched (Semantic)", y=display, x=semantic_counts, orientation="h", marker_color="#38BDF8"),
-            go.Bar(name="Missing", y=display, x=missing_counts, orientation="h", marker_color=_CORAL),
+            go.Bar(
+                name="Matched (Exact)",
+                y=display,
+                x=exact_counts,
+                orientation="h",
+                marker_color=_TEAL,
+                text=_labels(exact_counts),
+                textposition="inside",
+                insidetextanchor="middle",
+                hovertemplate="%{y} — %{fullData.name}: <b>%{x}</b><extra></extra>",
+            ),
+            go.Bar(
+                name="Matched (Semantic)",
+                y=display,
+                x=semantic_counts,
+                orientation="h",
+                marker_color="#38BDF8",
+                text=_labels(semantic_counts),
+                textposition="inside",
+                insidetextanchor="middle",
+                hovertemplate="%{y} — %{fullData.name}: <b>%{x}</b><extra></extra>",
+            ),
+            go.Bar(
+                name="Missing",
+                y=display,
+                x=missing_counts,
+                orientation="h",
+                marker_color=_CORAL,
+                text=_labels(missing_counts),
+                textposition="inside",
+                insidetextanchor="middle",
+                hovertemplate="%{y} — %{fullData.name}: <b>%{x}</b><extra></extra>",
+            ),
         ]
     )
-    fig.update_layout(barmode="stack", legend={"orientation": "h", "y": -0.22})
-    fig.update_xaxes(title="Skill Count", dtick=1)
+    max_total = max(
+        (e + s + m for e, s, m in zip(exact_counts, semantic_counts, missing_counts, strict=True)),
+        default=0,
+    )
+    fig.update_layout(
+        barmode="stack",
+        legend={
+            "orientation": "h",
+            "y": -0.38,
+            "yanchor": "top",
+            "x": 0.5,
+            "xanchor": "center",
+        },
+    )
+    if max_total <= 8:
+        fig.update_xaxes(title="Skill Count", dtick=1, rangemode="tozero")
+    else:
+        fig.update_xaxes(title="Skill Count", nticks=7, rangemode="tozero")
     fig.update_yaxes(title="")
-    return _apply_base_layout(fig, "Matched vs Missing Skills by Tier", height=280)
+    fig = _apply_base_layout(fig, "Matched vs Missing Skills by Tier", height=310)
+    fig.update_layout(margin={"l": 20, "r": 24, "t": 48, "b": 72})
+    return fig
 
 
 def create_ats_categories_chart(ats_report: ATSReport) -> go.Figure:
@@ -149,7 +200,13 @@ def create_ats_categories_chart(ats_report: ATSReport) -> go.Figure:
             hovertemplate="%{y}: <b>%{x:.1f}/100</b><extra></extra>",
         )
     )
-    fig.add_vline(x=70, line_dash="dash", line_color=_MUTED, annotation_text="Target 70")
+    fig.add_vline(
+        x=70,
+        line_dash="dash",
+        line_color=_MUTED,
+        annotation_text="Target 70",
+        annotation_position="top",
+    )
     fig.update_xaxes(range=[0, 112], title="Heuristic Score (0–100)")
     fig.update_yaxes(title="")
     return _apply_base_layout(fig, "ATS-Readiness Category Breakdown (Heuristic)", height=290)
@@ -191,6 +248,8 @@ def create_batch_ranking_chart(
         )
     )
     fig.update_xaxes(range=[0, 112], title="Overall Match Score (0–100)")
-    fig.update_yaxes(title="")
+    fig.update_yaxes(title="", automargin=True)
     height = max(260, min(620, 90 + 38 * len(labels)))
-    return _apply_base_layout(fig, "Batch Resume Ranking (Decision Support Only)", height=height)
+    fig = _apply_base_layout(fig, "Batch Resume Ranking (Decision Support Only)", height=height)
+    fig.update_layout(margin={"l": 16, "r": 36, "t": 50, "b": 38})
+    return fig
