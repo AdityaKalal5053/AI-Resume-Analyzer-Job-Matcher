@@ -91,7 +91,7 @@ def _render_results(bundle: SingleAnalysisBundle) -> None:
             k1.metric(
                 "Semantic",
                 f"{res.semantic_score:.1f}",
-                help="Scale: /100. Cosine similarity of local CPU MiniLM embeddings (if enabled).",
+                help="Scale: /100. Cosine similarity of CPU MiniLM embeddings (when available).",
             )
             k2.metric(
                 "Skill Overlap",

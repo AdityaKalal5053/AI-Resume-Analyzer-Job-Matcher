@@ -385,7 +385,7 @@ def _add_page_footer(canvas: Any, doc: Any) -> None:
     canvas.drawString(
         1.8 * cm,
         1.0 * cm,
-        "AI Resume Analyzer & Job Matcher — Local-first, PII-redacted decision-support report",
+        "AI Resume Analyzer & Job Matcher — PII-redacted decision-support report",
     )
     canvas.drawRightString(A4[0] - 1.8 * cm, 1.0 * cm, f"Page {doc.page}")
     canvas.restoreState()

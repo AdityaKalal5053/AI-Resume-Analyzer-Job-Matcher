@@ -75,7 +75,10 @@ def main() -> None:
         unsafe_allow_html=True,
     )
     st.title(APP_NAME)
-    st.caption(f"Version {APP_VERSION} — Local-first, explainable decision support")
+    st.caption(
+        f"Version {APP_VERSION} — Explainable, privacy-aware decision support "
+        "(runs locally when self-hosted; on hosted server when viewed via Streamlit Cloud)"
+    )
     st.info(HUMAN_IN_THE_LOOP_DISCLAIMER)
 
     with st.sidebar:
