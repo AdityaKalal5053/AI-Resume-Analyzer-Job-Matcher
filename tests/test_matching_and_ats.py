@@ -347,3 +347,83 @@ def test_end_to_end_matching_ranking_and_determinism() -> None:
     assert match_resume_to_job(
         res_strong, jd_ml, encoder=None, renormalize_missing=False
     ).weights_used["semantic"] == pytest.approx(0.40)
+
+
+def test_step2_empty_jd_renorm_ats_parity_dedup_one_to_one_and_metric_regex() -> None:
+    from resume_matcher.matching import match_resume_to_job_detailed
+    from resume_matcher.schemas import SkillGapResult, SkillMatch
+
+    # 1. Empty JD skills -> skill weight redistributed cleanly when renormalize_missing=True.
+    parsed_res = ParsedResume(
+        clean_text="Experienced specialist leading operations and stakeholder strategy.",
+        extracted_skills=["python"],
+    )
+    empty_jd = JobSpec(title="Generalist", clean_text="Leading operations and strategy.")
+    m_renorm = match_resume_to_job(parsed_res, empty_jd, encoder=None, renormalize_missing=True)
+    assert m_renorm.weights_used["skill"] == 0.0
+    assert m_renorm.weights_used["lexical"] == pytest.approx(1.0)
+    assert any("skill weight redistributed" in n.lower() for n in m_renorm.notes)
+
+    m_keep = match_resume_to_job(parsed_res, empty_jd, encoder=None, renormalize_missing=False)
+    assert m_keep.weights_used["skill"] == pytest.approx(0.30)
+
+    # 2 & 3. ATS case-insensitive/tier dedup and discounted semantic skill credit parity.
+    dedup_jd = JobSpec(
+        title="Engineer",
+        required_skills=["Python", "python", "  SQL  "],
+        preferred_skills=["PYTHON", "Docker"],
+        all_skills=["python", "sql", "docker"],
+    )
+    gap = SkillGapResult(
+        exact_matches=[
+            SkillMatch(jd_skill="python", resume_skill="python", similarity=1.0, match_type="exact", tier="required"),
+        ],
+        semantic_matches=[
+            SkillMatch(jd_skill="sql", resume_skill="postgresql", similarity=0.80, match_type="semantic", tier="required"),
+        ],
+        missing_preferred=["docker"],
+    )
+    ats_discounted = evaluate_ats_readiness(
+        parsed_res, job_spec=dedup_jd, skill_gap=gap, lexical_score=50.0, semantic_credit_factor=0.70
+    )
+    ats_full = evaluate_ats_readiness(
+        parsed_res, job_spec=dedup_jd, skill_gap=gap, lexical_score=50.0, semantic_credit_factor=1.0
+    )
+    req_item = next(c for c in ats_discounted.checks if c.name == "Required JD skill coverage")
+    pref_item = next(c for c in ats_discounted.checks if c.name == "Preferred JD skill coverage")
+    # Normalized req_total=2 (python, sql), pref_total=1 (docker only).
+    assert "2/2 required" in req_item.detail
+    assert req_item.score == pytest.approx((1.0 + 0.70 * 0.80) / 2.0, abs=1e-3)
+    assert "0/1 preferred" in pref_item.detail
+    assert ats_discounted.category_scores["keywords"] < ats_full.category_scores["keywords"]
+
+    # 4. Global greedy 1-to-1 semantic matching prevents double-counting one resume skill.
+    multi_jd = JobSpec(required_skills=["kubernetes", "docker"], all_skills=["kubernetes", "docker"])
+    _, one_to_one_detail, _ = analyze_skill_gap(
+        ["k8s"],
+        multi_jd,
+        encoder=_make_fake_encoder(),
+        semantic_threshold=0.72,
+    )
+    assert len(one_to_one_detail.result.semantic_matches) == 1
+    assert len(one_to_one_detail.missing_required) == 1
+
+    # 5. match_resume_to_job_detailed matches match_resume_to_job identically.
+    detailed_res, detailed_gap = match_resume_to_job_detailed(parsed_res, dedup_jd, encoder=None)
+    plain_res = match_resume_to_job(parsed_res, dedup_jd, encoder=None)
+    assert detailed_res.model_dump() == plain_res.model_dump()
+    assert detailed_gap.result.model_dump() == plain_res.skill_gap.model_dump()
+
+    # 8. Tightened quantified metric regex rejects stray space-separated number+letter.
+    no_metric_res = ParsedResume(
+        clean_text="EXPERIENCE\n- Reviewed section 10 b and room 4 m with peers during term 2 k.",
+        sections={"experience": "- Reviewed section 10 b and room 4 m with peers during term 2 k."},
+    )
+    metric_res = ParsedResume(
+        clean_text="EXPERIENCE\n- Scaled service to 50k+ users and saved $1.2M annually.",
+        sections={"experience": "- Scaled service to 50k+ users and saved $1.2M annually."},
+    )
+    no_m_item = next(c for c in evaluate_ats_readiness(no_metric_res).checks if c.name == "Quantified outcomes/metrics")
+    yes_m_item = next(c for c in evaluate_ats_readiness(metric_res).checks if c.name == "Quantified outcomes/metrics")
+    assert no_m_item.score == 0.0
+    assert yes_m_item.score > 0.0

@@ -23,7 +23,7 @@ MODELS_DIR = PROJECT_ROOT / "models"
 REPORTS_DIR = PROJECT_ROOT / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
 
-# Initial configurable default weights (to be validated via ablation in Phase 7)
+# Initial configurable default weights (pending future benchmark/ablation validation)
 DEFAULT_MATCH_WEIGHTS: dict[str, float] = {
     "semantic": 0.40,
     "skill": 0.30,

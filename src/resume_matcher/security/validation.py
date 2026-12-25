@@ -14,6 +14,7 @@ from pathlib import Path
 from resume_matcher.config import ALLOWED_UPLOAD_EXTENSIONS
 
 DEFAULT_MAX_DOCX_UNCOMPRESSED_BYTES = 25 * 1024 * 1024  # 25 MB zip-bomb guard
+DEFAULT_MAX_DOCX_ENTRIES = 500  # guard against huge empty-entry ZIP archives
 _CONTROL_CHARS_RE = re.compile(r"[\x00-\x1f\x7f]")
 _UNSAFE_FILENAME_CHARS_RE = re.compile(r"[^A-Za-z0-9._\- ()]")
 _PDF_MAGIC = b"%PDF-"
@@ -71,6 +72,7 @@ def sanitize_filename(raw_name: str, max_length: int = 120) -> str:
 def validate_docx_zip_safety(
     data: bytes,
     max_uncompressed_bytes: int = DEFAULT_MAX_DOCX_UNCOMPRESSED_BYTES,
+    max_entries: int = DEFAULT_MAX_DOCX_ENTRIES,
 ) -> None:
     """Verify DOCX bytes form a safe, bounded ZIP archive with required OOXML marker."""
     if not data.startswith(_ZIP_MAGICS):
@@ -80,6 +82,10 @@ def validate_docx_zip_safety(
             infos = zf.infolist()
             if not infos:
                 raise CorruptedDocumentError("Uploaded .docx archive is empty.")
+            if len(infos) > max_entries:
+                raise FileTooLargeError(
+                    "Uploaded .docx archive contains too many entries."
+                )
             names = {info.filename for info in infos}
             if "[Content_Types].xml" not in names or "word/document.xml" not in names:
                 raise CorruptedDocumentError(

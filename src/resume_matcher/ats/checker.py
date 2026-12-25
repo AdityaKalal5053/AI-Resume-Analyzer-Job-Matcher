@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import math
 import re
-from collections.abc import Mapping
+from collections.abc import Mapping, Sequence
 
 from resume_matcher.config import DEFAULT_ATS_WEIGHTS
 from resume_matcher.schemas import ATSCheckItem, ATSReport, JobSpec, ParsedResume, SkillGapResult
+
+DEFAULT_ATS_SEMANTIC_CREDIT_FACTOR = 0.70
 
 ATS_DISCLAIMER = (
     "Heuristic ATS-readiness indicator based on common parsing practices, "
@@ -19,7 +21,7 @@ _QUANTIFIED_METRIC_RE = re.compile(
     r"\b\d[\d,.]*\+?\s*(?:users|customers|clients|records|rows|hours|hrs|days|weeks|"
     r"months|years|ms|seconds|requests|tickets|projects|pipelines|models|endpoints|"
     r"defects|bugs|servers|deployments|teams|engineers|students)\b|"
-    r"\b\d+(?:\.\d+)?\s*[kKmMbB]\+?)",
+    r"(?<!\w)\$?\d+(?:\.\d+)?[kKmMbB]\+?(?=\s|[.,;:)!?]|$))",
     re.IGNORECASE,
 )
 
@@ -214,28 +216,49 @@ def _check_sections(parsed: ParsedResume) -> tuple[float, list[ATSCheckItem]]:
     return round(cat_score, 2), items
 
 
+def _normalize_skill_set(skills: Sequence[str]) -> set[str]:
+    return {" ".join(str(s).strip().lower().split()) for s in skills if str(s).strip()}
+
+
 def _check_keywords(
     job_spec: JobSpec,
     skill_gap: SkillGapResult | None,
     lexical_score: float | None,
+    *,
+    semantic_credit_factor: float = DEFAULT_ATS_SEMANTIC_CREDIT_FACTOR,
 ) -> tuple[float, list[ATSCheckItem]]:
-    req_total = len(set(job_spec.required_skills))
-    pref_total = len(set(job_spec.preferred_skills))
-    gen_total = len(set(job_spec.all_skills))
+    req_set = _normalize_skill_set(job_spec.required_skills)
+    pref_set = _normalize_skill_set(job_spec.preferred_skills) - req_set
+    gen_set = _normalize_skill_set(job_spec.all_skills)
+    req_total = len(req_set)
+    pref_total = len(pref_set)
+    gen_total = len(gen_set)
+
+    def _weighted_hits(tier: str | None) -> tuple[float, int]:
+        if skill_gap is None:
+            return 0.0, 0
+        exact_n = sum(1 for m in skill_gap.exact_matches if tier is None or m.tier == tier)
+        sem_credit = sum(
+            semantic_credit_factor * m.similarity
+            for m in skill_gap.semantic_matches
+            if tier is None or m.tier == tier
+        )
+        sem_n = sum(1 for m in skill_gap.semantic_matches if tier is None or m.tier == tier)
+        return float(exact_n) + sem_credit, exact_n + sem_n
 
     if skill_gap is not None and req_total > 0:
-        req_matched = sum(1 for m in (*skill_gap.exact_matches, *skill_gap.semantic_matches) if m.tier == "required")
-        req_cov = _clamp01(req_matched / req_total)
-        req_detail = f"{req_matched}/{req_total} required skills aligned."
+        req_credit, req_matched = _weighted_hits("required")
+        req_cov = _clamp01(req_credit / req_total)
+        req_detail = f"{req_matched}/{req_total} required skills aligned (weighted coverage {req_cov * 100:.1f}%)."
         req_rec = (
             ""
             if not skill_gap.missing_required
             else f"Add genuine evidence for missing required skills: {', '.join(skill_gap.missing_required[:5])}."
         )
     elif skill_gap is not None and gen_total > 0:
-        gen_matched = len(skill_gap.exact_matches) + len(skill_gap.semantic_matches)
-        req_cov = _clamp01(gen_matched / gen_total)
-        req_detail = f"{gen_matched}/{gen_total} general JD skills aligned."
+        gen_credit, gen_matched = _weighted_hits(None)
+        req_cov = _clamp01(gen_credit / gen_total)
+        req_detail = f"{gen_matched}/{gen_total} general JD skills aligned (weighted coverage {req_cov * 100:.1f}%)."
         req_rec = "" if req_cov >= 0.7 else "Strengthen alignment with key JD terminology."
     else:
         req_cov = 0.0
@@ -243,9 +266,9 @@ def _check_keywords(
         req_rec = "Review job description keywords manually."
 
     if skill_gap is not None and pref_total > 0:
-        pref_matched = sum(1 for m in (*skill_gap.exact_matches, *skill_gap.semantic_matches) if m.tier == "preferred")
-        pref_cov = _clamp01(pref_matched / pref_total)
-        pref_detail = f"{pref_matched}/{pref_total} preferred skills aligned."
+        pref_credit, pref_matched = _weighted_hits("preferred")
+        pref_cov = _clamp01(pref_credit / pref_total)
+        pref_detail = f"{pref_matched}/{pref_total} preferred skills aligned (weighted coverage {pref_cov * 100:.1f}%)."
         pref_rec = (
             ""
             if not skill_gap.missing_preferred
@@ -441,8 +464,13 @@ def evaluate_ats_readiness(
     skill_gap: SkillGapResult | None = None,
     lexical_score: float | None = None,
     weights: Mapping[str, float] | None = None,
+    semantic_credit_factor: float = DEFAULT_ATS_SEMANTIC_CREDIT_FACTOR,
 ) -> ATSReport:
     """Evaluate transparent heuristic ATS-readiness (JD-aligned or standalone resume-only)."""
+    if not (0.0 <= semantic_credit_factor <= 1.0):
+        raise ValueError(
+            f"semantic_credit_factor must be in [0, 1], got {semantic_credit_factor}"
+        )
     base_weights = _validate_ats_weights(weights)
 
     parse_score, parse_items = _check_parseability(parsed)
@@ -459,7 +487,12 @@ def evaluate_ats_readiness(
     checks: list[ATSCheckItem] = [*parse_items, *sec_items, *impact_items, *read_items]
 
     if job_spec is not None:
-        kw_score, kw_items = _check_keywords(job_spec, skill_gap, lexical_score)
+        kw_score, kw_items = _check_keywords(
+            job_spec,
+            skill_gap,
+            lexical_score,
+            semantic_credit_factor=semantic_credit_factor,
+        )
         category_scores["keywords"] = kw_score
         checks.extend(kw_items)
         active_weights = base_weights

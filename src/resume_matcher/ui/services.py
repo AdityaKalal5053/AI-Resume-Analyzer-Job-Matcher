@@ -14,8 +14,7 @@ from resume_matcher.embeddings import EmbeddingEncoder, ModelNotAvailableError
 from resume_matcher.genai import MatchExplanation, generate_match_explanation
 from resume_matcher.matching import (
     SkillGapDetail,
-    analyze_skill_gap,
-    match_resume_to_job,
+    match_resume_to_job_detailed,
     rank_resumes,
 )
 from resume_matcher.ml import RoleClassifier
@@ -30,9 +29,7 @@ from resume_matcher.schemas import JobSpec, MatchResult, ParsedResume
 from resume_matcher.security import ResumeValidationError, sanitize_filename
 
 DEFAULT_ROLE_MODEL_PATH = MODELS_DIR / "role_classifier_e1.joblib"
-DEFAULT_LOCAL_HF_CACHE = (
-    Path(r"D:\hf_cache") if os.name == "nt" else Path.home() / ".cache" / "huggingface"
-)
+DEFAULT_LOCAL_HF_CACHE: Path | None = Path(r"D:\hf_cache") if os.name == "nt" else None
 
 
 @dataclass(frozen=True)
@@ -67,7 +64,7 @@ def resolve_local_hf_cache_dir() -> Path | None:
         candidate = Path(env_home)
         if candidate.exists():
             return candidate
-    if DEFAULT_LOCAL_HF_CACHE.exists():
+    if DEFAULT_LOCAL_HF_CACHE is not None and DEFAULT_LOCAL_HF_CACHE.exists():
         return DEFAULT_LOCAL_HF_CACHE
     default_user_cache = Path.home() / ".cache" / "huggingface"
     if (default_user_cache / "hub").exists():
@@ -176,7 +173,7 @@ def analyze_single_resume(
 
     warnings: list[str] = []
     active_encoder = encoder
-    match_result = match_resume_to_job(
+    match_result, skill_detail = match_resume_to_job_detailed(
         profile.parsed_resume,
         job_spec,
         profile=profile,
@@ -185,13 +182,6 @@ def analyze_single_resume(
         taxonomy=tax,
         weights=weights,
         include_ats=True,
-    )
-    _, skill_detail, _ = analyze_skill_gap(
-        profile.parsed_resume.extracted_skills,
-        job_spec,
-        skill_matches=profile.skill_matches,
-        encoder=active_encoder,
-        taxonomy=tax,
     )
 
     # Strict consent gate: never pass enable_gemini=True unless user explicitly consented.

@@ -102,10 +102,10 @@ D:\conda_envs\resume-matcher\python.exe -m pytest -v --tb=short
 D:\conda_envs\resume-matcher\python.exe -m ruff check src tests app.py
 ```
 
-- **Default offline suite:** **`116 passed, 1 skipped, 19 warnings`** (the skipped test is the gated live MiniLM smoke test).
+- **Default offline suite:** **`117 passed, 1 skipped, 19 warnings`** (the skipped test is the gated live MiniLM smoke test).
 - **Live offline MiniLM verification (`HF_HOME=D:\hf_cache`, `HF_HUB_OFFLINE=1`, `RUN_SLOW_EMBEDDING_TESTS=1`):** `tests/test_embeddings.py` **`11 passed, 5 warnings`**; all `8` synthetic resumes, dense skills/URL stress text, and giant unbroken URL chunked cleanly to `<= 250` tokens (`<= 256` limit).
 - **Module coverage snapshots:** `embeddings/` `89%`, `matching/` + `ats/` `95%`, `genai/` `91%`, `reporting/` + `ui/` `92%`.
-- **Ruff:** `src/`, `tests/`, and `app.py` pass cleanly. *(One pre-existing unused import `pathlib.Path` remains in `scripts/run_phase3c_experiments.py:14`.)*
+- **Ruff:** `src/`, `tests/`, `app.py`, and `scripts/` pass cleanly.
 - **Not yet verified:** Live Google Gemini API calls (mocked offline tests only) and an audited 30–50 pair real-world resume–JD relevance benchmark/weight ablation.
 
 ## Troubleshooting
