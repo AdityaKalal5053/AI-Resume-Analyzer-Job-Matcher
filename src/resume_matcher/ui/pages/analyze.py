@@ -9,7 +9,6 @@ import streamlit as st
 
 from resume_matcher.ats import ATS_DISCLAIMER
 from resume_matcher.embeddings import EmbeddingEncoder
-from resume_matcher.genai import HUMAN_IN_THE_LOOP_DISCLAIMER
 from resume_matcher.ml import RoleClassifier
 from resume_matcher.reporting import build_csv_export, build_json_export, build_pdf_report
 from resume_matcher.security import ResumeValidationError, detect_pii_counts
@@ -78,20 +77,54 @@ def _render_results(bundle: SingleAnalysisBundle) -> None:
     )
 
     with tab_overview:
-        col_g, col_k = st.columns([1.05, 1.35])
+        col_g, col_k = st.columns([1.0, 1.4])
         with col_g:
-            st.plotly_chart(create_overall_score_gauge(res.overall_score))
+            st.plotly_chart(
+                create_overall_score_gauge(res.overall_score),
+                config={"displayModeBar": False},
+            )
         with col_k:
-            k1, k2 = st.columns(2)
-            k1.metric("Semantic Similarity", f"{res.semantic_score:.1f}/100")
-            k2.metric("Skill Overlap", f"{res.skill_score:.1f}/100")
-            k3, k4 = st.columns(2)
-            k3.metric("Lexical Similarity", f"{res.lexical_score:.1f}/100")
-            k4.metric("Experience Relevance", f"{res.experience_score:.1f}/100")
-            if res.ats_report is not None:
-                st.metric("ATS Heuristic Score", f"{res.ats_report.overall_score:.1f}/100")
+            req_matched = len(bundle.skill_detail.matched_required)
+            req_total = req_matched + len(bundle.skill_detail.missing_required)
+            req_display = f"{req_matched}/{req_total}" if req_total > 0 else "—"
+            k1, k2, k3 = st.columns(3)
+            k1.metric(
+                "Semantic",
+                f"{res.semantic_score:.1f}",
+                help="Scale: /100. Cosine similarity of local CPU MiniLM embeddings (if enabled).",
+            )
+            k2.metric(
+                "Skill Overlap",
+                f"{res.skill_score:.1f}",
+                help="Scale: /100. Tiered JD taxonomy skill alignment (exact matches prioritized).",
+            )
+            k3.metric(
+                "Lexical",
+                f"{res.lexical_score:.1f}",
+                help="Scale: /100. Pair-local TF-IDF cosine similarity between resume and JD text.",
+            )
+            k4, k5, k6 = st.columns(3)
+            k4.metric(
+                "Experience",
+                f"{res.experience_score:.1f}",
+                help="Scale: /100. Compares interval-merged resume years to JD minimum requirement.",
+            )
+            k5.metric(
+                "ATS Heuristic",
+                f"{res.ats_report.overall_score:.1f}" if res.ats_report else "N/A",
+                help="Scale: /100. Transparent 5-category heuristic checklist (non-proprietary).",
+            )
+            k6.metric(
+                "Req. Skills Met",
+                req_display,
+                help="Matched required JD skills vs total required JD skills.",
+            )
+            st.caption("Component and ATS scores are shown on a /100 scale.")
 
-        st.plotly_chart(create_component_breakdown_chart(res))
+        st.plotly_chart(
+            create_component_breakdown_chart(res),
+            config={"displayModeBar": False},
+        )
 
         if res.predicted_role_categories:
             st.subheader("Auxiliary ML Role Prediction (Context Only)")
@@ -125,7 +158,10 @@ def _render_results(bundle: SingleAnalysisBundle) -> None:
             )
 
     with tab_skills:
-        st.plotly_chart(create_skill_gap_chart(res.skill_gap))
+        st.plotly_chart(
+            create_skill_gap_chart(res.skill_gap),
+            config={"displayModeBar": False},
+        )
 
         c_left, c_right = st.columns(2)
         with c_left:
@@ -165,7 +201,10 @@ def _render_results(bundle: SingleAnalysisBundle) -> None:
         else:
             st.info(ATS_DISCLAIMER)
             st.metric("Overall ATS-Readiness Heuristic", f"{ats.overall_score:.1f}/100")
-            st.plotly_chart(create_ats_categories_chart(ats))
+            st.plotly_chart(
+                create_ats_categories_chart(ats),
+                config={"displayModeBar": False},
+            )
             _render_md_table(
                 ["Category", "Check", "Status", "Score (%)", "Detail", "Recommendation"],
                 [
@@ -233,18 +272,22 @@ def _render_results(bundle: SingleAnalysisBundle) -> None:
             data=json_bytes,
             file_name="resume_match_report.json",
             mime="application/json",
+            use_container_width=True,
         )
         d2.download_button(
             label="Download CSV Breakdown",
             data=csv_bytes,
             file_name="resume_match_breakdown.csv",
             mime="text/csv",
+            use_container_width=True,
         )
         d3.download_button(
             label="Download PDF Report",
             data=pdf_bytes,
             file_name="resume_match_report.pdf",
             mime="application/pdf",
+            type="primary",
+            use_container_width=True,
         )
 
         with st.expander("Preview Redacted Resume Text (Privacy Check)"):
@@ -277,7 +320,6 @@ def render_analyze_page(
 ) -> None:
     """Render the Single Resume Analysis page."""
     st.header("Analyze Resume vs Job Description")
-    st.caption(HUMAN_IN_THE_LOOP_DISCLAIMER)
 
     catalog = load_synthetic_sample_catalog()
     demo_resumes = catalog["resumes"]
@@ -325,7 +367,7 @@ def render_analyze_page(
         jd_title = jt_col.text_input("Job Title (optional)", key=f"single_jd_title_{widget_nonce}")
         jd_company = jc_col.text_input("Company (optional)", key=f"single_jd_company_{widget_nonce}")
 
-    if st.button("Analyze Match", type="primary"):
+    if st.button("Analyze Match", type="primary", use_container_width=True):
         file_bytes: bytes | None = None
         filename = ""
         is_demo = demo_jd_choice != "(None)"

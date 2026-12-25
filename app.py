@@ -70,6 +70,10 @@ def main() -> None:
         st.session_state["widget_nonce"] = 0
     widget_nonce = int(st.session_state["widget_nonce"])
 
+    st.markdown(
+        "<style>.block-container { padding-top: 2rem; }</style>",
+        unsafe_allow_html=True,
+    )
     st.title(APP_NAME)
     st.caption(f"Version {APP_VERSION} — Local-first, explainable decision support")
     st.info(HUMAN_IN_THE_LOOP_DISCLAIMER)
@@ -103,6 +107,11 @@ def main() -> None:
         )
         if not role_model_ready:
             st.caption("Auxiliary role classifier artifact not included in cloud demo.")
+        if not local_minilm_ready and not role_model_ready:
+            st.caption(
+                "Running in lightweight lexical/skill-only mode "
+                "(optional MiniLM and E1 models not loaded)."
+            )
 
         with st.expander("Match Weight Overrides"):
             w_sem = st.slider("Semantic", 0.0, 1.0, float(DEFAULT_MATCH_WEIGHTS["semantic"]), 0.05)

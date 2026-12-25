@@ -195,8 +195,29 @@ def test_all_five_plotly_charts_and_edge_cases() -> None:
     f_batch_empty = create_batch_ranking_chart([], [])
     assert isinstance(f_batch_empty, go.Figure) and len(f_batch_empty.data) == 0
 
-    # Empty skill gap still builds 3 stacked bars.
-    assert len(create_skill_gap_chart(SkillGapResult()).data) == 3
+    # Empty skill gap still builds 3 stacked bars with non-overlapping legend and aligned height.
+    empty_gap_fig = create_skill_gap_chart(SkillGapResult())
+    assert len(empty_gap_fig.data) == 3
+    assert empty_gap_fig.layout.height == 310
+    assert empty_gap_fig.layout.legend.y <= -0.32
+    assert empty_gap_fig.layout.margin.b >= 64
+    assert empty_gap_fig.layout.xaxis.dtick == 1
+
+    # Populated high-count skill gap uses adaptive ticks, hover templates, and non-zero labels.
+    big_gap = SkillGapResult(
+        missing_required=[f"skill-{i}" for i in range(12)],
+        missing_preferred=["pref-1"],
+    )
+    big_gap_fig = create_skill_gap_chart(big_gap)
+    assert big_gap_fig.layout.xaxis.dtick is None
+    assert big_gap_fig.layout.xaxis.nticks == 7
+    assert "fullData.name" in big_gap_fig.data[2].hovertemplate
+    assert "12" in list(big_gap_fig.data[2].text)
+    assert list(big_gap_fig.data[0].text) == ["", "", ""]
+
+    # Component chart matches skill gap height; batch ranking enables y-axis automargin.
+    assert f_comp.layout.height == 310
+    assert f_batch.layout.yaxis.automargin is True
 
 
 def test_services_consent_gate_batch_isolation_and_loaders(tmp_path: Path) -> None:
@@ -337,9 +358,13 @@ def test_streamlit_apptest_smoke_offline(monkeypatch: pytest.MonkeyPatch) -> Non
     assert not at.exception
     assert "batch_analysis_bundle" in at.session_state
 
-    # Navigate to Methodology & Privacy.
+    # Navigate to Methodology & Privacy and verify exactly one disclaimer info banner.
     at.sidebar.radio[0].set_value("Methodology & Privacy").run()
     assert not at.exception
+    disclaimer_infos = [
+        el for el in at.info if "never for automated hiring or rejection" in el.value.lower()
+    ]
+    assert len(disclaimer_infos) == 1
 
 
 def test_role_classifier_default_e1_loader_and_fallbacks(tmp_path: Path) -> None:

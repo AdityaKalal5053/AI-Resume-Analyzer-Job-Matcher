@@ -8,7 +8,6 @@ from typing import Any
 import streamlit as st
 
 from resume_matcher.embeddings import EmbeddingEncoder
-from resume_matcher.genai import HUMAN_IN_THE_LOOP_DISCLAIMER
 from resume_matcher.ml import RoleClassifier
 from resume_matcher.reporting import build_batch_csv_export
 from resume_matcher.ui.charts import (
@@ -16,6 +15,7 @@ from resume_matcher.ui.charts import (
     create_component_breakdown_chart,
     create_skill_gap_chart,
 )
+from resume_matcher.ui.pages.analyze import _render_md_table
 from resume_matcher.ui.services import (
     BatchAnalysisBundle,
     analyze_batch_resumes,
@@ -35,7 +35,6 @@ def render_batch_page(
 ) -> None:
     """Render the Batch Resume Matching & Ranking page."""
     st.header("Batch Resume Matching & Ranking")
-    st.caption(HUMAN_IN_THE_LOOP_DISCLAIMER)
 
     catalog = load_synthetic_sample_catalog()
     demo_jobs = catalog["jobs"]
@@ -71,7 +70,7 @@ def render_batch_page(
         key=f"batch_jd_text_{widget_nonce}_{demo_jd_choice}",
     )
 
-    if st.button("Rank Resumes", type="primary"):
+    if st.button("Rank Resumes", type="primary", use_container_width=True):
         items: list[tuple[bytes, str]] = []
         if use_demo_batch:
             for meta in catalog["resumes"]:
@@ -118,7 +117,10 @@ def render_batch_page(
         for rank, (orig_idx, _) in enumerate(bundle.ranked_results, start=1)
     ]
     results_only = [res for _, res in bundle.ranked_results]
-    st.plotly_chart(create_batch_ranking_chart(labels, results_only))
+    st.plotly_chart(
+        create_batch_ranking_chart(labels, results_only),
+        config={"displayModeBar": False},
+    )
 
     table_rows: list[list[Any]] = []
     for rank, (orig_idx, res) in enumerate(bundle.ranked_results, start=1):
@@ -128,40 +130,17 @@ def render_batch_page(
                 rank,
                 parsed.source_filename,
                 f"{res.overall_score:.1f}",
-                f"{res.semantic_score:.1f}",
                 f"{res.skill_score:.1f}",
-                f"{res.lexical_score:.1f}",
                 f"{res.experience_score:.1f}",
                 f"{res.ats_report.overall_score:.1f}" if res.ats_report else "—",
                 len(res.skill_gap.missing_required),
-                f"{parsed.estimated_years_experience:.1f}"
-                if parsed.estimated_years_experience is not None
-                else "—",
                 res.predicted_role_categories[0][0] if res.predicted_role_categories else "—",
             ]
         )
-    headers = [
-        "Rank",
-        "Filename",
-        "Overall",
-        "Semantic",
-        "Skill",
-        "Lexical",
-        "Experience",
-        "ATS",
-        "Missing Req",
-        "Est. Exp (yrs)",
-        "Aux Role",
-    ]
-    md_lines = [
-        "| " + " | ".join(headers) + " |",
-        "| " + " | ".join("---" for _ in headers) + " |",
-    ]
-    for row in table_rows:
-        md_lines.append(
-            "| " + " | ".join(str(v).replace("|", "\\|").replace("\n", " ") for v in row) + " |"
-        )
-    st.markdown("\n".join(md_lines))
+    _render_md_table(
+        ["Rank", "Resume", "Overall", "Skill", "Exp", "ATS", "Missing Req", "Aux Role"],
+        table_rows,
+    )
 
     csv_bytes = build_batch_csv_export(bundle.ranked_results, bundle.resumes, bundle.job_spec)
     st.download_button(
@@ -169,6 +148,7 @@ def render_batch_page(
         data=csv_bytes,
         file_name="batch_resume_ranking.csv",
         mime="text/csv",
+        use_container_width=True,
     )
 
     st.subheader("Inspect Candidate Details")
@@ -177,9 +157,15 @@ def render_batch_page(
     sel_orig_idx, sel_res = bundle.ranked_results[sel_pos]
     c1, c2 = st.columns(2)
     with c1:
-        st.plotly_chart(create_component_breakdown_chart(sel_res))
+        st.plotly_chart(
+            create_component_breakdown_chart(sel_res),
+            config={"displayModeBar": False},
+        )
     with c2:
-        st.plotly_chart(create_skill_gap_chart(sel_res.skill_gap))
+        st.plotly_chart(
+            create_skill_gap_chart(sel_res.skill_gap),
+            config={"displayModeBar": False},
+        )
     st.caption(f"Inspecting: {bundle.resumes[sel_orig_idx].source_filename}")
     for note in sel_res.notes:
         st.markdown(f"- {note}")
