@@ -33,3 +33,30 @@ All template rows currently stored in `resume_jd_benchmark_template.jsonl` are *
 - Every real-world resume added in later phases MUST be verified for license/permission and scrubbed of direct PII (names, emails, phones, URLs, mailing addresses, DOB).
 - Every record MUST explicitly record `source_type`, `synthetic` (`true`/`false`), `is_template` (`true`/`false`), `provenance_note`, `pii_checked`, and `dedup_hash`.
 - Deduplication hash rule: `sha256(normalize(resume_text) + "||" + normalize(jd_text))` where `normalize(text)` lowercases and collapses whitespace.
+
+## 6. Djinni Structured-Profile Annotation Guidelines (Phase 3-BM2)
+
+> **Scope note:** Intended for independently sourced, MIT-licensed **Djinni** English IT/tech candidate profiles (`lang-uk/recruitment-dataset-candidate-profiles-english`) and English job postings (`lang-uk/recruitment-dataset-job-descriptions-english`). All raw/private benchmark JSONL and CSV files MUST live strictly inside gitignored `data/benchmark/private/`.
+
+### 6.1 Profile Format vs Full PDF Resumes
+- Djinni candidate profiles are concise, structured online text summaries rather than multi-column PDF resumes. Do **not** penalize candidates for lacking PDF-style section headings (`SUMMARY`, `CONTACT`, `REFERENCES`).
+- Evaluate actual technical depth, tools, project context, and domain alignment described in the profile body.
+- Document explicitly in `REAL_BENCHMARK_CARD.md` that this benchmark evaluates **IT/tech text matching**, not non-tech industries (e.g., `AGRICULTURE`, `HEALTHCARE`) or multi-column PDF layout/OCR parsing.
+
+### 6.2 Pre-Annotation Scrubbing Checklist
+Before grading or saving any record to `data/benchmark/private/real_world_pairs.jsonl`:
+- Strip salary/hourly-rate expectations, relocation/remote/city tags, English-level headers, and messaging handles (`Telegram`, `Skype`, `Discord`, `Viber`, `WhatsApp`).
+- Remove recruiter names, company-specific emails, phone numbers, and profile URLs; confirm `detect_pii_counts()` returns zero structured PII (`--strict-real-world`).
+- Assign independent IDs (`DW-RES-###`, `DW-JD-###`, `RW-###`) and never reuse an ID with modified text.
+
+### 6.3 Grade-Boundary Examples for Tech Profiles
+- **Grade `3` vs `2`:** A Senior Python/FastAPI backend engineer lacking only a minor preferred tool (`Redis`) is grade `3`; one missing a *core* required stack pillar (e.g., no `Kubernetes`/`Terraform` for a DevOps JD requiring both) is grade `2`.
+- **Grade `2` vs `1`:** A QA automation engineer with SQL + Python scripting applying to a Data Analyst role with no BI dashboarding (`Power BI`/`Tableau`) is grade `2` if ETL/analytics work is demonstrated, otherwise grade `1`.
+- **Grade `1` vs `0`:** A React frontend engineer applying to a backend Python/Django role shares general software-engineering context (grade `1`); a digital marketing/sales profile applying to a Cloud/DevOps role is an unrelated mismatch (grade `0`).
+- **Missing experience field:** If years of experience are omitted from a profile, judge seniority cautiously from project scope and tooling depth — never invent exact years.
+
+### 6.4 Blind Annotation & Quality Control
+- **No model anchoring:** Annotators MUST grade pairs blind to all model outputs (`overall_score`, `skill_score`, `semantic_score`, `lexical_score`, `experience_score`).
+- **Skill-audit subset (`skill_audit_schema.json`):** Select `18–20` stratified records (`SA-001`..`SA-020`) and manually list canonical `expected_skills` plus `expected_years` (`null` if ambiguous/omitted) to evaluate `extract_skills()` Precision/Recall/F1 separately from match scoring.
+- **Intra-annotator QC (solo workflow):** After a 24–48 hour cooldown, blind re-grade a shuffled `12–15` pair subset (prior grades and rationales hidden) and compute quadratic weighted Cohen's `κ` (target **`κ ≥ 0.75`**). Adjudicate disagreements of `≥ 2` grades and record the final `κ` in `REAL_BENCHMARK_CARD.md`.
+- **Automated gate:** Every finalized real-world file must pass `scripts/validate_benchmark.py --benchmark data/benchmark/private/real_world_pairs.jsonl --strict-real-world` before Phase 3-BM3 evaluation.

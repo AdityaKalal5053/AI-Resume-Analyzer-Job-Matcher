@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.resume-matcher/schemas/skill_audit_record.schema.json",
+  "title": "Skill Extraction Audit Record",
+  "description": "Schema for one manually audited resume or JD skill-extraction record used to compute Precision, Recall, and F1 against the canonical taxonomy.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "doc_type",
+    "source_id",
+    "role_family",
+    "text",
+    "expected_skills",
+    "expected_years",
+    "notes",
+    "source_type",
+    "synthetic",
+    "pii_checked",
+    "dedup_hash"
+  ],
+  "properties": {
+    "item_id": {
+      "type": "string",
+      "pattern": "^SA-[0-9]{3}$"
+    },
+    "doc_type": {
+      "type": "string",
+      "enum": ["resume", "jd"]
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role_family": {
+      "type": "string",
+      "enum": [
+        "data_science_ml",
+        "software_engineering",
+        "frontend_fullstack",
+        "data_engineering",
+        "cloud_devops",
+        "qa_testing",
+        "cybersecurity",
+        "product_business",
+        "cross_domain"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 50
+    },
+    "expected_skills": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "expected_years": {
+      "type": ["number", "null"],
+      "minimum": 0
+    },
+    "notes": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": ["synthetic_template", "public_anonymized"]
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "pii_checked": {
+      "type": "boolean"
+    },
+    "dedup_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}
