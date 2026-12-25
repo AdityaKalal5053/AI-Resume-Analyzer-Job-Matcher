@@ -20,6 +20,7 @@ from resume_matcher.matching.scoring import (
 from resume_matcher.matching.skill_gap import (
     DEFAULT_SEMANTIC_CREDIT_FACTOR,
     DEFAULT_SEMANTIC_SKILL_THRESHOLD,
+    SkillGapDetail,
     analyze_skill_gap,
 )
 from resume_matcher.ml.classifier import RoleClassifier
@@ -33,20 +34,12 @@ def _resolve_profile(
     profile: EnrichedResumeProfile | None,
     taxonomy: SkillTaxonomy,
 ) -> EnrichedResumeProfile:
-    if profile is not None:
-        return profile
-    if (
-        parsed.extracted_skills
-        or parsed.estimated_years_experience is not None
-        or parsed.education_levels
-    ):
-        # Respect an already-enriched ParsedResume without re-running NLP needlessly,
-        # while still returning provenance when callers pass an EnrichedResumeProfile.
-        return build_enriched_profile(parsed, taxonomy=taxonomy)
-    return build_enriched_profile(parsed, taxonomy=taxonomy)
+    # Always build provenance when callers do not supply an EnrichedResumeProfile,
+    # since ParsedResume alone does not retain per-skill section evidence.
+    return profile if profile is not None else build_enriched_profile(parsed, taxonomy=taxonomy)
 
 
-def match_resume_to_job(
+def match_resume_to_job_detailed(
     parsed: ParsedResume,
     job_spec: JobSpec,
     *,
@@ -62,8 +55,8 @@ def match_resume_to_job(
     semantic_credit_factor: float = DEFAULT_SEMANTIC_CREDIT_FACTOR,
     include_ats: bool = True,
     top_evidence_k: int = 5,
-) -> MatchResult:
-    """Match a parsed resume against a structured JobSpec with full explainability.
+) -> tuple[MatchResult, SkillGapDetail]:
+    """Match a parsed resume against a JobSpec and return (MatchResult, SkillGapDetail).
 
     Runs strictly in memory using `clean_text` and `sections`. Never produces
     automated accept/reject decisions; intended strictly as decision support.
@@ -104,7 +97,13 @@ def match_resume_to_job(
         semantic_threshold=semantic_skill_threshold,
         semantic_credit_factor=semantic_credit_factor,
     )
-    extra_notes.extend(skill_notes)
+    skill_active = bool(skill_detail.skill_categories)
+    if not skill_active and renormalize_missing:
+        extra_notes.append(
+            "No taxonomy skills detected in job description; skill weight redistributed."
+        )
+    else:
+        extra_notes.extend(skill_notes)
 
     # 3. Lexical similarity (pair-local TF-IDF cosine, zero corpus leakage).
     lex_score = lexical_similarity(res_text, jd_text)
@@ -120,7 +119,9 @@ def match_resume_to_job(
 
     # Determine effective weights transparently.
     if renormalize_missing:
-        active_keys: list[str] = ["skill", "lexical"]
+        active_keys: list[str] = ["lexical"]
+        if skill_active:
+            active_keys.append("skill")
         if semantic_active:
             active_keys.append("semantic")
         if experience_active:
@@ -168,9 +169,10 @@ def match_resume_to_job(
             skill_gap=skill_detail.result,
             lexical_score=lex_score,
             weights=ats_weights,
+            semantic_credit_factor=semantic_credit_factor,
         )
 
-    return MatchResult(
+    result = MatchResult(
         overall_score=overall_score,
         semantic_score=semantic_score,
         skill_score=skill_score,
@@ -183,6 +185,44 @@ def match_resume_to_job(
         top_evidence_pairs=evidence_pairs,
         notes=notes,
     )
+    return result, skill_detail
+
+
+def match_resume_to_job(
+    parsed: ParsedResume,
+    job_spec: JobSpec,
+    *,
+    profile: EnrichedResumeProfile | None = None,
+    encoder: EmbeddingEncoder | None = None,
+    role_classifier: RoleClassifier | None = None,
+    taxonomy: SkillTaxonomy | None = None,
+    weights: Mapping[str, float] | None = None,
+    ats_weights: Mapping[str, float] | None = None,
+    renormalize_missing: bool = True,
+    missing_experience_policy: MissingExperiencePolicy = "neutral",
+    semantic_skill_threshold: float = DEFAULT_SEMANTIC_SKILL_THRESHOLD,
+    semantic_credit_factor: float = DEFAULT_SEMANTIC_CREDIT_FACTOR,
+    include_ats: bool = True,
+    top_evidence_k: int = 5,
+) -> MatchResult:
+    """Match a parsed resume against a structured JobSpec with full explainability."""
+    result, _ = match_resume_to_job_detailed(
+        parsed,
+        job_spec,
+        profile=profile,
+        encoder=encoder,
+        role_classifier=role_classifier,
+        taxonomy=taxonomy,
+        weights=weights,
+        ats_weights=ats_weights,
+        renormalize_missing=renormalize_missing,
+        missing_experience_policy=missing_experience_policy,
+        semantic_skill_threshold=semantic_skill_threshold,
+        semantic_credit_factor=semantic_credit_factor,
+        include_ats=include_ats,
+        top_evidence_k=top_evidence_k,
+    )
+    return result
 
 
 def rank_resumes(

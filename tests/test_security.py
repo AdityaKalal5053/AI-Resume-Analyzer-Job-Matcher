@@ -172,3 +172,13 @@ def test_validate_docx_zip_malformed_and_uncompressed_size_limit() -> None:
         zf.writestr("word/document.xml", "A" * 200_000)
     with pytest.raises(FileTooLargeError):
         validate_docx_zip_safety(buf_bomb.getvalue(), max_uncompressed_bytes=50_000)
+
+    # Valid OOXML zip exceeding entry-count limit
+    buf_entries = io.BytesIO()
+    with zipfile.ZipFile(buf_entries, "w") as zf:
+        zf.writestr("[Content_Types].xml", "<Types/>")
+        zf.writestr("word/document.xml", "<w:document/>")
+        for i in range(10):
+            zf.writestr(f"word/extra_{i}.xml", "<x/>")
+    with pytest.raises(FileTooLargeError, match="too many entries"):
+        validate_docx_zip_safety(buf_entries.getvalue(), max_entries=5)

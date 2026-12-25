@@ -152,6 +152,7 @@ def analyze_skill_gap(
             unmatched_jd.append((jd_skill, tier))
 
     # Optional semantic matching strictly for unmatched JD skills vs unmatched resume skills.
+    # Global greedy 1-to-1 assignment prevents one resume skill from satisfying multiple JD skills.
     remaining_res = [s for s in res_unique if s not in matched_res_exact]
     still_missing: list[tuple[str, SkillTier]] = []
     if encoder is not None and unmatched_jd and remaining_res:
@@ -160,21 +161,35 @@ def analyze_skill_gap(
         res_vecs = encoder.encode_texts(remaining_res)
         sim_matrix = cosine_similarity_matrix(jd_vecs, res_vecs)
 
-        for row_idx, (jd_skill, tier) in enumerate(unmatched_jd):
-            best_col = int(np.argmax(sim_matrix[row_idx]))
-            best_sim = float(sim_matrix[row_idx, best_col])
-            if np.isfinite(best_sim) and best_sim >= semantic_threshold:
-                semantic_matches.append(
-                    SkillMatch(
-                        jd_skill=jd_skill,
-                        resume_skill=remaining_res[best_col],
-                        similarity=round(float(np.clip(best_sim, 0.0, 1.0)), 4),
-                        match_type="semantic",
-                        tier=tier,
-                    )
+        candidates: list[tuple[float, int, int]] = []
+        for row_idx in range(len(unmatched_jd)):
+            for col_idx in range(len(remaining_res)):
+                sim = float(sim_matrix[row_idx, col_idx])
+                if np.isfinite(sim) and sim >= semantic_threshold:
+                    candidates.append((sim, row_idx, col_idx))
+        candidates.sort(key=lambda item: (-item[0], item[1], item[2]))
+
+        used_jd: set[int] = set()
+        used_res: set[int] = set()
+        for best_sim, row_idx, col_idx in candidates:
+            if row_idx in used_jd or col_idx in used_res:
+                continue
+            used_jd.add(row_idx)
+            used_res.add(col_idx)
+            jd_skill, tier = unmatched_jd[row_idx]
+            semantic_matches.append(
+                SkillMatch(
+                    jd_skill=jd_skill,
+                    resume_skill=remaining_res[col_idx],
+                    similarity=round(float(np.clip(best_sim, 0.0, 1.0)), 4),
+                    match_type="semantic",
+                    tier=tier,
                 )
-            else:
-                still_missing.append((jd_skill, tier))
+            )
+        semantic_matches.sort(key=lambda m: (m.tier, m.jd_skill))
+        still_missing = [
+            item for row_idx, item in enumerate(unmatched_jd) if row_idx not in used_jd
+        ]
     else:
         still_missing = unmatched_jd
 
