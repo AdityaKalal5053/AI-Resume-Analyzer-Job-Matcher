@@ -45,6 +45,14 @@ data/processed/*.csv
 !data/processed/.gitkeep
 !data/processed/prep_summary.json
 
+# Private / real-world benchmark datasets (never publish raw real-world text)
+data/benchmark/private/*
+!data/benchmark/private/.gitkeep
+data/benchmark/real_*.jsonl
+data/benchmark/real_*.csv
+data/benchmark/skill_audit_*.jsonl
+data/benchmark/skill_audit_*.csv
+
 # Trained model binaries (top-level & nested; keep placeholder & aggregate metrics JSON)
 models/**/*.joblib
 models/**/*.pkl
